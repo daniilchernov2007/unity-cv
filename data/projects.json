@@ -408,6 +408,46 @@
           "googlePlay": "https://play.google.com/store/apps/details?id=com.pu8.tapit.out",
           "appStore": "https://apps.apple.com/au/app/tap-it-out-color-puzzle/id6770504411"
         }
+      },
+      {
+        "title": "Word Sort: Solitaire Puzzle",
+        "role": "Gameplay & Technical Developer",
+        "company": "PatternMasters",
+        "description": "A word-solitaire puzzle for Android: collect cards with related words — ocean and wave, sun and summer — into stacks to clear the board. A full reskin and re-release of the studio's solitaire-associations game, published by PlayStorm.",
+        "technologies": [
+          "Unity",
+          "TeamCity CI/CD",
+          "Addressables",
+          "Varioqub",
+          "AppLovin MAX",
+          "Firebase",
+          "AppMetrica",
+          "Unity IAP"
+        ],
+        "date": "2026",
+        "team": "Team of 4",
+        "image": "/images/wordSort.png",
+        "github": "",
+        "platforms": "Android",
+        "responsibilities": [
+          "Developed the game as the main client developer on a team of 4 — a full reskin of the studio's solitaire-associations title, re-released by PlayStorm",
+          "Built the CI/CD pipeline on TeamCity with a custom .NET build tool: Unity batchmode builds (.aab / .ipa), signing, and automatic upload to Google Play and TestFlight",
+          "Set up remote content delivery: Addressables bundles and balance defs on CDN — content updates without a store release",
+          "Created a content validation system (icons, themes, categories, locales) with build-time reports sent to the team's Pachca messenger",
+          "Configured Varioqub A/B tests and Firebase Remote Config, and wrote a cloud-config guide for game designers",
+          "Implemented the analytics layer end to end: level, ads, resource, tutorial, and UI events with common args, on Firebase and AppMetrica",
+          "Developed monetization: piggy bank, fortune wheel, daily rewards, infinite lives, offers, and Unity IAP (deferred purchases, restore); AppLovin MAX ads with banners, interstitials, and an ad-break system",
+          "Supported the live release (1.0.0–1.0.2): notifications, rate-us with user feedback, support logs, and fixes down to Android 8.1 SSL quirks"
+        ],
+        "features": [
+          "Word-association solitaire with jokers and boosters",
+          "Difficulty service that adapts to the player",
+          "Meta systems: daily rewards, fortune wheel, piggy bank, infinite lives",
+          "Remote content and balance updates without a store release"
+        ],
+        "storeLinks": {
+          "googlePlay": "https://play.google.com/store/apps/details?id=com.pu8.word.sort"
+        }
       }
     ],
     "inDevelopment": [
@@ -940,6 +980,46 @@
         "storeLinks": {
           "googlePlay": "https://play.google.com/store/apps/details?id=com.pu8.tapit.out",
           "appStore": "https://apps.apple.com/au/app/tap-it-out-color-puzzle/id6770504411"
+        }
+      },
+      {
+        "title": "Word Sort: Solitaire Puzzle",
+        "role": "Геймплей и технический разработчик",
+        "company": "PatternMasters",
+        "description": "Словесный пасьянс-головоломка для Android: собирай в стопки карты со связанными по смыслу словами и очищай доску. Полный рескин и переиздание пасьянса-ассоциаций студии. Издатель — PlayStorm.",
+        "technologies": [
+          "Unity",
+          "TeamCity CI/CD",
+          "Addressables",
+          "Varioqub",
+          "AppLovin MAX",
+          "Firebase",
+          "AppMetrica",
+          "Unity IAP"
+        ],
+        "date": "2026",
+        "team": "Команда из 4 человек",
+        "image": "/images/wordSort.png",
+        "github": "",
+        "platforms": "Android",
+        "responsibilities": [
+          "Разрабатывал игру как основной клиент-разработчик в команде из 4 человек — полный рескин пасьянса-ассоциаций студии, переизданный PlayStorm под названием Word Sort",
+          "Поднял CI/CD на TeamCity с собственной .NET-утилитой сборки: batchmode-сборки Unity (.aab / .ipa), подпись и автоматическая загрузка в Google Play и TestFlight",
+          "Настроил доставку удалённого контента: Addressables-бандлы и балансные дефы на CDN — обновление контента без релиза в сторе",
+          "Сделал систему валидации контента (иконки, темы, категории, локали) с отчётами сборки в мессенджер команды Pachca",
+          "Настроил A/B-тесты Varioqub и Firebase Remote Config, написал гайд по облачному конфигу для геймдизайнеров",
+          "Реализовал слой аналитики целиком: события уровней, рекламы, ресурсов, туториала и UI с общими аргументами — на Firebase и AppMetrica",
+          "Развивал монетизацию: копилка, колесо фортуны, ежедневные награды, бесконечные жизни, офферы и Unity IAP (отложенные покупки, восстановление покупок); реклама AppLovin MAX с баннерами, интерстишлами и системой ad break",
+          "Поддерживал живой релиз (1.0.0–1.0.2): пуши, rate-us с фидбеком игрока, саппорт-логи и фиксы вплоть до SSL на Android 8.1"
+        ],
+        "features": [
+          "Пасьянс на словесных ассоциациях с джокерами и бустерами",
+          "Адаптивная сложность под игрока",
+          "Мета-системы: ежедневные награды, колесо фортуны, копилка, бесконечные жизни",
+          "Удалённое обновление контента и баланса без релиза"
+        ],
+        "storeLinks": {
+          "googlePlay": "https://play.google.com/store/apps/details?id=com.pu8.word.sort"
         }
       }
     ],
