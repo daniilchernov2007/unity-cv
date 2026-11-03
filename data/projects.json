@@ -80,7 +80,7 @@
         ],
         "date": "2025",
         "team": "Team of 4 people",
-        "image": "/images/quiz.png",
+        "image": "/images/quiz.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -115,7 +115,7 @@
         ],
         "date": "2025",
         "team": "Solo Developer",
-        "image": "/images/avalanche.png",
+        "image": "/images/avalanche.webp",
         "github": "",
         "platforms": "Android, IOS, WebGL",
         "responsibilities": [
@@ -147,7 +147,7 @@
         ],
         "date": "2025",
         "team": "Solo Developer",
-        "image": "/images/orb2048.png",
+        "image": "/images/orb2048.webp",
         "github": "",
         "platforms": "Android, IOS, WebGL",
         "responsibilities": [
@@ -250,7 +250,7 @@
         ],
         "date": "2024-2025",
         "team": "In-house team",
-        "image": "/images/rome.png",
+        "image": "/images/rome.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -281,7 +281,7 @@
         ],
         "date": "2024-2025",
         "team": "In-house team",
-        "image": "/images/oldhouse.png",
+        "image": "/images/oldhouse.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -386,7 +386,7 @@
         ],
         "date": "2026",
         "team": "In-house team",
-        "image": "/images/tapItOut.png",
+        "image": "/images/tapItOut.webp",
         "github": "",
         "platforms": "Android, IOS",
         "responsibilities": [
@@ -426,7 +426,7 @@
         ],
         "date": "2026",
         "team": "Team of 4",
-        "image": "/images/wordSort.png",
+        "image": "/images/wordSort.webp",
         "github": "",
         "platforms": "Android",
         "responsibilities": [
@@ -654,7 +654,7 @@
         ],
         "date": "2025",
         "team": "Команда из 4 человек",
-        "image": "/images/quiz.png",
+        "image": "/images/quiz.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -688,7 +688,7 @@
         ],
         "date": "2025",
         "team": "Команда из 1 человека",
-        "image": "/images/avalanche.png",
+        "image": "/images/avalanche.webp",
         "github": "",
         "platforms": "Android, IOS, WebGL",
         "responsibilities": [
@@ -720,7 +720,7 @@
         ],
         "date": "2025",
         "team": "Команда из 1 человека",
-        "image": "/images/orb2048.png",
+        "image": "/images/orb2048.webp",
         "github": "",
         "platforms": "Android, IOS, WebGL",
         "responsibilities": [
@@ -823,7 +823,7 @@
         ],
         "date": "2024-2025",
         "team": "Команда студии",
-        "image": "/images/rome.png",
+        "image": "/images/rome.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -854,7 +854,7 @@
         ],
         "date": "2024-2025",
         "team": "Команда студии",
-        "image": "/images/oldhouse.png",
+        "image": "/images/oldhouse.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -959,7 +959,7 @@
         ],
         "date": "2026",
         "team": "Команда студии",
-        "image": "/images/tapItOut.png",
+        "image": "/images/tapItOut.webp",
         "github": "",
         "platforms": "Android, IOS",
         "responsibilities": [
@@ -999,7 +999,7 @@
         ],
         "date": "2026",
         "team": "Команда из 4 человек",
-        "image": "/images/wordSort.png",
+        "image": "/images/wordSort.webp",
         "github": "",
         "platforms": "Android",
         "responsibilities": [
