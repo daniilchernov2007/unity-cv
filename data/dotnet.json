@@ -1,0 +1,184 @@
+{
+  "en": {
+    "projects": [
+      {
+        "id": "stackum",
+        "title": "Stackum CRM",
+        "role": "Co-founder, developer",
+        "status": "Own product · In production",
+        "description": "CRM for small businesses with online booking. I developed booking and scheduling and am responsible for the infrastructure: a separate database per company, daily backups, monitoring and deployment.",
+        "highlights": [
+          "Online booking and schedule",
+          "Separate database per company",
+          "Daily backups",
+          "Monitoring and deployment"
+        ],
+        "technologies": ["ASP.NET Core", "PostgreSQL"],
+        "website": "https://stackum.ru/",
+        "image": "/images/stackum.jpg",
+        "featured": true
+      },
+      {
+        "id": "local-ai-hub",
+        "title": "Local AI Hub — ZERO",
+        "role": "Own project",
+        "status": "Own project · In development",
+        "description": "Personal AI companion: a local server on C#/.NET 10 with long-term memory on SQLite, streaming chat and portability between machines. Runs on a local model through Ollama — one AI, one owner, no cloud and no accounts.",
+        "highlights": [
+          "Layered solution: API, Application, Contracts, Infrastructure",
+          "Long-term memory on SQLite, portable between machines",
+          "Unit and integration tests on xUnit, plus a benchmark tool",
+          "Desktop client on WPF and local speech recognition with Whisper",
+          "Localhost-only API that rejects outside connections"
+        ],
+        "technologies": ["C#", ".NET 10", "ASP.NET Core", "EF Core", "SQLite", "Ollama", "Whisper", "WPF", "xUnit"],
+        "featured": true
+      },
+      {
+        "id": "youtube-platform",
+        "title": "YouTube Channel Automation Platform",
+        "role": "Own project",
+        "status": "Own project",
+        "description": "Platform for automating YouTube channels, with LLM and YouTube API integrations.",
+        "highlights": [
+          "CQRS with MediatR",
+          "Background jobs on Hangfire",
+          "LLM and YouTube API integrations",
+          "Docker on a VPS, CI/CD through GitHub Actions"
+        ],
+        "technologies": ["ASP.NET Core 8", "C#", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker", "GitHub Actions"]
+      }
+    ],
+    "skills": [
+      { "title": "Language & runtime", "items": ["C#", ".NET 10", ".NET Core", ".NET Framework", "WPF"] },
+      { "title": "Backend & API", "items": ["ASP.NET Core", "REST API", "CQRS / MediatR", "EF Core", "Hangfire", "Webhooks"] },
+      { "title": "Data", "items": ["PostgreSQL", "SQLite", "MS SQL Server", "MySQL", "MongoDB", "Redis", "SQL"] },
+      { "title": "Architecture", "items": ["OOP", "SOLID", "Clean Architecture", "MVC", "MVP", "MVVM"] },
+      { "title": "Infra, CI/CD & tests", "items": ["Docker", "Git", "GitHub Actions", "TeamCity", "PowerShell", "xUnit", "Code review"] },
+      { "title": "Workflow", "items": ["AI-assisted development", "Claude Code", "Cursor", "MCP servers"] }
+    ],
+    "experience": [
+      {
+        "company": "PatternMasters",
+        "position": "C# Developer",
+        "duration": "January 2026 – November 2026",
+        "responsibilities": [
+          "Internal .NET tools (C#, .NET 10) for the build and release pipeline",
+          "Console app that builds Android and iOS builds and uploads them to Google Play via the Android Publisher API",
+          "Content and config uploader to object storage (AWS SDK for S3, Yandex Cloud) with manifest versioning",
+          "Google Sheets and Drive API parser that turns spreadsheets into JSON configs and generates code",
+          "CI/CD on TeamCity: Windows and macOS agents, PowerShell scripts, build notifications via webhooks",
+          "Reworked the reflection-based JSON config patcher for remote config and A/B tests",
+          "External services and SDK integrations: Firebase, AppMetrica, AppsFlyer, ad mediation, in-app purchases",
+          "Client-side C# (Unity): architecture, async/await, memory and performance optimization",
+          "Daily work with AI agents (Claude Code, Cursor) and MCP servers"
+        ]
+      },
+      {
+        "company": "CarrotHood",
+        "position": "C# Developer (Unity)",
+        "duration": "August 2023 – September 2025",
+        "responsibilities": [
+          "Designed and implemented logic and service systems: event mechanics, data persistence, API interaction",
+          "Team work on product support and growth: task planning, code review, shipping updates",
+          "Performance through asynchronous programming and multithreading",
+          "Legacy code refactoring and architecture improvements",
+          "Integrations with analytics, platform SDKs and external REST services",
+          "Adapted apps to different environments and platforms (Android, Web)",
+          "Worked with QA, designers and analysts towards project goals"
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "projects": [
+      {
+        "id": "stackum",
+        "title": "Stackum CRM",
+        "role": "Сооснователь, разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "CRM для малого бизнеса с онлайн-записью. Разработал онлайн-запись и расписание, отвечаю за инфраструктуру: отдельная база данных на каждую компанию, ежедневные бэкапы, мониторинг и деплой.",
+        "highlights": [
+          "Онлайн-запись и расписание",
+          "Отдельная база данных на каждую компанию",
+          "Ежедневные бэкапы",
+          "Мониторинг и деплой"
+        ],
+        "technologies": ["ASP.NET Core", "PostgreSQL"],
+        "website": "https://stackum.ru/",
+        "image": "/images/stackum.jpg",
+        "featured": true
+      },
+      {
+        "id": "local-ai-hub",
+        "title": "Local AI Hub — ZERO",
+        "role": "Личный проект",
+        "status": "Личный проект · в разработке",
+        "description": "Личный ИИ-компаньон: локальный сервер на C#/.NET 10 с долговременной памятью на SQLite, стриминговым чатом и переносимостью между машинами. Работает на локальной модели через Ollama — один ИИ, один владелец, без облака и аккаунтов.",
+        "highlights": [
+          "Многослойное решение: API, Application, Contracts, Infrastructure",
+          "Долговременная память на SQLite с переносом между машинами",
+          "Unit- и интеграционные тесты на xUnit, собственный бенчмарк",
+          "Десктопный клиент на WPF и локальное распознавание речи через Whisper",
+          "API только для localhost: внешние подключения отклоняются"
+        ],
+        "technologies": ["C#", ".NET 10", "ASP.NET Core", "EF Core", "SQLite", "Ollama", "Whisper", "WPF", "xUnit"],
+        "featured": true
+      },
+      {
+        "id": "youtube-platform",
+        "title": "Платформа автоматизации YouTube-каналов",
+        "role": "Личный проект",
+        "status": "Личный проект",
+        "description": "Платформа для автоматизации YouTube-каналов с интеграциями LLM и YouTube API.",
+        "highlights": [
+          "CQRS на MediatR",
+          "Фоновые задачи на Hangfire",
+          "Интеграции с LLM и YouTube API",
+          "Docker на VPS, CI/CD через GitHub Actions"
+        ],
+        "technologies": ["ASP.NET Core 8", "C#", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker", "GitHub Actions"]
+      }
+    ],
+    "skills": [
+      { "title": "Язык и платформа", "items": ["C#", ".NET 10", ".NET Core", ".NET Framework", "WPF"] },
+      { "title": "Backend и API", "items": ["ASP.NET Core", "REST API", "CQRS / MediatR", "EF Core", "Hangfire", "Webhooks"] },
+      { "title": "Базы данных", "items": ["PostgreSQL", "SQLite", "MS SQL Server", "MySQL", "MongoDB", "Redis", "SQL"] },
+      { "title": "Архитектура", "items": ["OOP", "SOLID", "Clean Architecture", "MVC", "MVP", "MVVM"] },
+      { "title": "Инфраструктура, CI/CD и тесты", "items": ["Docker", "Git", "GitHub Actions", "TeamCity", "PowerShell", "xUnit", "Code review"] },
+      { "title": "Рабочий процесс", "items": ["Разработка с AI", "Claude Code", "Cursor", "MCP-серверы"] }
+    ],
+    "experience": [
+      {
+        "company": "PatternMasters",
+        "position": "C#-разработчик",
+        "duration": "Январь 2026 – Ноябрь 2026",
+        "responsibilities": [
+          "Внутренние .NET-утилиты (C#, .NET 10) для сборочного конвейера",
+          "Консольное приложение для сборки Android- и iOS-билдов и загрузки их в Google Play через Android Publisher API",
+          "Утилита выгрузки контента и конфигураций в объектное хранилище (AWS SDK для S3, Yandex Cloud) с версионированием манифестов",
+          "Парсер Google Sheets и Drive API: превращает таблицы в JSON-конфиги и генерирует код",
+          "CI/CD на TeamCity: агенты на Windows и macOS, сценарии на PowerShell, уведомления о сборках через вебхуки",
+          "Переписал рефлексионный патчер JSON-конфигов для удалённой конфигурации и A/B-тестов",
+          "Интеграция внешних сервисов и SDK: Firebase, AppMetrica, AppsFlyer, рекламная медиация, внутриигровые покупки",
+          "Клиентская разработка на C# (Unity): архитектура, async/await, оптимизация памяти и производительности",
+          "Ежедневная работа с AI-агентами (Claude Code, Cursor) и MCP-серверами"
+        ]
+      },
+      {
+        "company": "CarrotHood",
+        "position": "C#-разработчик (Unity)",
+        "duration": "Август 2023 – Сентябрь 2025",
+        "responsibilities": [
+          "Проектирование и реализация логики и сервисных систем: событийные механики, сохранение данных, взаимодействие с API",
+          "Работа в команде над поддержкой и развитием продукта: планирование задач, участие в code review, выпуск обновлений",
+          "Оптимизация кода и работы приложений: асинхронное программирование и многопоточность",
+          "Рефакторинг и поддержка legacy-кода, внедрение улучшений в архитектуру",
+          "Интеграция со сторонними сервисами и API: аналитика, платформенные SDK, внешние REST-сервисы",
+          "Адаптация приложений под разные окружения и платформы (Android, Web)",
+          "Взаимодействие с командой (QA, дизайнеры, аналитики) для достижения целей проекта"
+        ]
+      }
+    ]
+  }
+}

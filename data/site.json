@@ -1,0 +1,388 @@
+{
+  "en": {
+    "name": "Daniil Chernov",
+    "nav": {
+      "home": "Home",
+      "dotnet": "C# / .NET",
+      "unity": "Unity",
+      "about": "About",
+      "contacts": "Contacts",
+      "menu": "Menu",
+      "close": "Close"
+    },
+    "workTogether": "Let's work together.",
+    "writeMe": "write me",
+    "downloadResume": "Download resume",
+    "viewProjects": "View projects",
+    "home": {
+      "title": "C# Software Engineer",
+      "about": "C# developer in commercial work since 2023: .NET tools and backend services on ASP.NET Core, and Unity games shipped from prototype to store release.",
+      "stack": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Docker",
+        "Unity",
+        "CI/CD"
+      ],
+      "statYears": "years of commercial experience",
+      "statScope": "Backend · Tools · Games",
+      "statScopeLabel": "what I build",
+      "directions": "Two directions",
+      "directionsNote": "both in C#",
+      "direction": "Direction",
+      "dotnetLead": "Backend development: services, APIs, internal tooling and CI/CD automation.",
+      "dotnetPoints": [
+        "Backend Development",
+        "ASP.NET Core",
+        "API & Integrations",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "Developer Tools"
+      ],
+      "dotnetFacts": "Stackum CRM in production · .NET tooling for the release pipeline at PatternMasters",
+      "viewDotnet": "View .NET projects",
+      "unityLead": "Gameplay, game systems, tools and performance for mobile, WebGL and PC.",
+      "unityPoints": [
+        "Unity / C#",
+        "Gameplay Programming",
+        "Game Systems",
+        "Tools Development",
+        "Optimization",
+        "Mobile · WebGL · PC"
+      ],
+      "unityFacts": "{count} released games · PatternMasters, CarrotHood",
+      "viewUnity": "View games",
+      "keyProjects": "Key projects",
+      "aboutTitle": "About",
+      "aboutNote": "in short",
+      "aboutLead": "Based in Ekaterinburg. I work remotely, in a hybrid format or on site, and I'm open to relocating. AI agents are part of my daily work: Claude Code, Cursor and MCP servers.",
+      "moreAbout": "More about me",
+      "keyProjectsNote": "",
+      "experience": [
+        {
+          "company": "PatternMasters",
+          "position": "C# / Unity Developer",
+          "duration": "January 2026 – November 2026",
+          "tags": [
+            ".NET tooling",
+            "Unity"
+          ]
+        },
+        {
+          "company": "CarrotHood",
+          "position": "C# Developer (Unity)",
+          "duration": "August 2023 – September 2025",
+          "tags": [
+            "C#",
+            "Unity"
+          ]
+        }
+      ]
+    },
+    "dotnet": {
+      "title": "C# / .NET Developer",
+      "about": "C# developer in commercial work since 2023. At work I write client-side C# and internal .NET tools for CI/CD and content delivery. Outside of work I build ASP.NET Core backends and bring them to production.",
+      "stack": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "EF Core",
+        "PostgreSQL",
+        "SQLite",
+        "Docker",
+        "REST API",
+        "CI/CD",
+        "xUnit"
+      ],
+      "statYears": "years of commercial experience",
+      "statScope": "Backend · Tools",
+      "statScopeLabel": "what I build",
+      "statFormat": "Remote · Hybrid",
+      "statFormatLabel": "work format",
+      "projects": "Projects",
+      "projectsNote": "own products & projects",
+      "experience": "Experience",
+      "experienceNote": "commercial",
+      "skills": "Skills",
+      "screensSoon": "screenshots soon",
+      "visitWebsite": "Visit website"
+    },
+    "about": {
+      "title": "C# Software Engineer",
+      "lead": "I'm Daniil Chernov, a C# developer from Ekaterinburg. I've been in commercial development since 2023, and C# has been my main language the whole way: from game logic and service systems to .NET tooling and ASP.NET Core backends.",
+      "stack": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Docker",
+        "Unity",
+        "Claude Code"
+      ],
+      "statYears": "years of commercial experience",
+      "statScope": "Remote · Hybrid",
+      "statScopeLabel": "work format",
+      "bioTitle": "How I work",
+      "paragraphs": [
+        "At PatternMasters I build internal .NET tools for the release pipeline and write client-side C#. Before that, at CarrotHood, I spent two years developing and supporting Unity games in a team.",
+        "Outside of work I build backend products on ASP.NET Core and bring them to production — Stackum, a CRM for small businesses, is the main one. I like writing clean, readable code and bringing projects to a polished state.",
+        "AI is part of how I work every day: I use Claude Code, Cursor and MCP servers."
+      ],
+      "factsTitle": "Facts",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Ekaterinburg, Russia"
+        },
+        {
+          "label": "Work format",
+          "value": "Remote · Hybrid · On-site"
+        },
+        {
+          "label": "Relocation",
+          "value": "Ready to relocate, ready for business trips"
+        },
+        {
+          "label": "Education",
+          "value": "B.Sc. Applied Informatics · Humanities University, Ekaterinburg, 2022"
+        },
+        {
+          "label": "English",
+          "value": "B1"
+        }
+      ],
+      "experienceTitle": "Experience",
+      "otherTitle": "Beyond C#",
+      "otherLead": "An app for studying driving theory: Flutter + Supabase, offline mode with sync, published in RuStore.",
+      "otherWebsite": "Open in RuStore",
+      "experience": [
+        {
+          "company": "PatternMasters",
+          "position": "C# / Unity Developer",
+          "duration": "January 2026 – November 2026",
+          "responsibilities": [
+            "Mobile games for iOS and Android on Unity (C#) — from prototype to store release",
+            "Internal .NET tools for the build and release pipeline",
+            "CI/CD on TeamCity: Android and iOS builds, store uploads",
+            "Performance: memory, FPS, build size",
+            "SDK integrations: analytics, ad mediation, in-app purchases"
+          ]
+        },
+        {
+          "company": "CarrotHood",
+          "position": "C# Developer (Unity)",
+          "duration": "August 2023 – September 2025",
+          "responsibilities": [
+            "Developed and supported Unity games in a team; 10+ updates for released games",
+            "Addressables and UniTask optimization, Android → WebGL porting",
+            "Legacy code refactoring and architecture improvements",
+            "WebGL platform SDKs, IAP and ads; analytics"
+          ]
+        }
+      ]
+    },
+    "contacts": {
+      "resumes": "Resumes (PDF)",
+      "resumeDotnet": "C# / .NET resume",
+      "resumeUnity": "Unity resume",
+      "download": "Download",
+      "formatLine": "Remote · Hybrid · On-site · Open to relocation"
+    }
+  },
+  "ru": {
+    "name": "Даниил Чернов",
+    "nav": {
+      "home": "Главная",
+      "dotnet": "C# / .NET",
+      "unity": "Unity",
+      "about": "Обо мне",
+      "contacts": "Контакты",
+      "menu": "Меню",
+      "close": "Закрыть"
+    },
+    "workTogether": "Давайте работать вместе.",
+    "writeMe": "пиши",
+    "downloadResume": "Скачать резюме",
+    "viewProjects": "Смотреть проекты",
+    "home": {
+      "title": "C# Software Engineer",
+      "about": "C#-разработчик, коммерческий опыт с 2023 года: .NET-инструменты и backend-сервисы на ASP.NET Core, игры на Unity — от прототипа до релиза в сторах.",
+      "stack": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Docker",
+        "Unity",
+        "CI/CD"
+      ],
+      "statYears": "коммерческой разработки",
+      "statScope": "Backend · Инструменты · Игры",
+      "statScopeLabel": "что я делаю",
+      "directions": "Два направления",
+      "directionsNote": "оба на C#",
+      "direction": "Направление",
+      "dotnetLead": "Backend-разработка: сервисы, API, внутренние инструменты и автоматизация CI/CD.",
+      "dotnetPoints": [
+        "Backend-разработка",
+        "ASP.NET Core",
+        "API и интеграции",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "Инструменты для разработчиков"
+      ],
+      "dotnetFacts": "Stackum CRM в продакшене · .NET-инструменты релизного конвейера в PatternMasters",
+      "viewDotnet": "Смотреть .NET-проекты",
+      "unityLead": "Геймплей, игровые системы, инструменты и производительность — mobile, WebGL и PC.",
+      "unityPoints": [
+        "Unity / C#",
+        "Геймплей-программирование",
+        "Игровые системы",
+        "Инструменты",
+        "Оптимизация",
+        "Mobile · WebGL · PC"
+      ],
+      "unityFacts": "{count} игр в сторах · PatternMasters, CarrotHood",
+      "viewUnity": "Смотреть игры",
+      "keyProjects": "Проекты",
+      "keyProjectsNote": "ключевые →",
+      "aboutTitle": "Обо мне",
+      "aboutNote": "коротко",
+      "aboutLead": "Живу в Екатеринбурге. Работаю удалённо, в гибридном формате или в офисе, готов к переезду. Каждый день работаю с AI-агентами: Claude Code, Cursor и MCP-серверы.",
+      "moreAbout": "Больше обо мне",
+      "experience": [
+        {
+          "company": "PatternMasters",
+          "position": "C# / Unity-разработчик",
+          "duration": "Январь 2026 – Ноябрь 2026",
+          "tags": [
+            ".NET-инструменты",
+            "Unity"
+          ]
+        },
+        {
+          "company": "CarrotHood",
+          "position": "C#-разработчик (Unity)",
+          "duration": "Август 2023 – Сентябрь 2025",
+          "tags": [
+            "C#",
+            "Unity"
+          ]
+        }
+      ]
+    },
+    "dotnet": {
+      "title": "C# / .NET-разработчик",
+      "about": "C#-разработчик, коммерческий опыт с 2023 года. На работе пишу клиентскую часть на C# и внутренние .NET-утилиты для CI/CD и доставки контента. Вне работы делаю backend-проекты на ASP.NET Core и довожу их до продакшена.",
+      "stack": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "EF Core",
+        "PostgreSQL",
+        "SQLite",
+        "Docker",
+        "REST API",
+        "CI/CD",
+        "xUnit"
+      ],
+      "statYears": "коммерческой разработки",
+      "statScope": "Backend · Инструменты",
+      "statScopeLabel": "что я делаю",
+      "statFormat": "Удалённо · Гибрид",
+      "statFormatLabel": "формат работы",
+      "projects": "Проекты",
+      "projectsNote": "свои продукты и проекты",
+      "experience": "Опыт",
+      "experienceNote": "коммерческий",
+      "skills": "Навыки",
+      "screensSoon": "скриншоты скоро",
+      "visitWebsite": "Открыть сайт"
+    },
+    "about": {
+      "title": "C# Software Engineer",
+      "lead": "Я — Даниил Чернов, C#-разработчик из Екатеринбурга. В коммерческой разработке с 2023 года, и всё это время мой основной язык — C#: от игровой логики и сервисных систем до .NET-инструментов и backend-сервисов на ASP.NET Core.",
+      "stack": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Docker",
+        "Unity",
+        "Claude Code"
+      ],
+      "statYears": "коммерческой разработки",
+      "statScope": "Удалённо · Гибрид",
+      "statScopeLabel": "формат работы",
+      "bioTitle": "Как я работаю",
+      "paragraphs": [
+        "В PatternMasters пишу внутренние .NET-инструменты для релизного конвейера и клиентскую часть на C#. До этого два года разрабатывал и поддерживал игры на Unity в команде CarrotHood.",
+        "Вне работы делаю backend-продукты на ASP.NET Core и довожу их до продакшена — основной из них Stackum, CRM для малого бизнеса. Люблю чистый, понятный код и доводить проекты до полированного состояния.",
+        "AI — часть моей ежедневной работы: пользуюсь Claude Code, Cursor и MCP-серверами каждый день."
+      ],
+      "factsTitle": "Факты",
+      "facts": [
+        {
+          "label": "Город",
+          "value": "Екатеринбург, Россия"
+        },
+        {
+          "label": "Формат работы",
+          "value": "Удалённо · Гибрид · В офисе"
+        },
+        {
+          "label": "Переезд",
+          "value": "Готов к переезду и командировкам"
+        },
+        {
+          "label": "Образование",
+          "value": "Бакалавр, прикладная информатика · Гуманитарный университет, Екатеринбург, 2022"
+        },
+        {
+          "label": "Английский",
+          "value": "B1"
+        }
+      ],
+      "experienceTitle": "Опыт",
+      "otherTitle": "Кроме C#",
+      "otherLead": "Приложение для подготовки к теории ПДД: Flutter + Supabase, офлайн-режим с синхронизацией, опубликовано в RuStore.",
+      "otherWebsite": "Открыть в RuStore",
+      "experience": [
+        {
+          "company": "PatternMasters",
+          "position": "C# / Unity-разработчик",
+          "duration": "Январь 2026 – Ноябрь 2026",
+          "responsibilities": [
+            "Мобильные игры под iOS и Android на Unity (C#) — от прототипа до релиза в сторах",
+            "Внутренние .NET-утилиты для сборочного конвейера",
+            "CI/CD на TeamCity: сборки Android и iOS, загрузка в сторы",
+            "Оптимизация: память, FPS, размер билда",
+            "Интеграция SDK: аналитика, рекламная медиация, внутриигровые покупки"
+          ]
+        },
+        {
+          "company": "CarrotHood",
+          "position": "C#-разработчик (Unity)",
+          "duration": "Август 2023 – Сентябрь 2025",
+          "responsibilities": [
+            "Разработка и поддержка игр на Unity в команде; более 10 обновлений вышедших игр",
+            "Оптимизация через Addressables и UniTask, портирование Android → WebGL",
+            "Рефакторинг legacy-кода и улучшения архитектуры",
+            "SDK WebGL-платформ, покупки и реклама; аналитика"
+          ]
+        }
+      ]
+    },
+    "contacts": {
+      "resumes": "Резюме (PDF)",
+      "resumeDotnet": "Резюме C# / .NET-разработчика",
+      "resumeUnity": "Резюме Unity-разработчика",
+      "download": "Скачать",
+      "formatLine": "Удалённо · Гибрид · В офисе · Готов к переезду"
+    }
+  }
+}

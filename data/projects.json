@@ -13,7 +13,7 @@
         ],
         "date": "2024",
         "team": "Solo Developer",
-        "image": "/images/aristocrasy.png",
+        "image": "/images/aristocrasy.webp",
         "github": "https://github.com/daniilchernov2007/roguelike",
         "platforms": "Android",
         "responsibilities": [
@@ -46,7 +46,7 @@
         ],
         "date": "2024",
         "team": "Team of 3",
-        "image": "/images/hexaSort.png",
+        "image": "/images/hexaSort.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -180,7 +180,7 @@
         ],
         "date": "2025",
         "team": "Team of 5 people",
-        "image": "/images/jokerino.png",
+        "image": "/images/jokerino.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -216,7 +216,7 @@
         ],
         "date": "2025",
         "team": "Team of 3 people",
-        "image": "/images/gossip.png",
+        "image": "/images/gossip.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -350,7 +350,7 @@
         ],
         "date": "2026",
         "team": "In-house team",
-        "image": "/images/royalSolitaire.png",
+        "image": "/images/royalSolitaire.webp",
         "github": "",
         "platforms": "Android, IOS",
         "responsibilities": [
@@ -587,7 +587,7 @@
         ],
         "date": "2024",
         "team": "Команда из 1 человека",
-        "image": "/images/aristocrasy.png",
+        "image": "/images/aristocrasy.webp",
         "github": "https://github.com/daniilchernov2007/roguelike",
         "platforms": "Android",
         "responsibilities": [
@@ -620,7 +620,7 @@
         ],
         "date": "2024",
         "team": "Команда из 3 человек",
-        "image": "/images/hexaSort.png",
+        "image": "/images/hexaSort.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -753,7 +753,7 @@
         ],
         "date": "2025",
         "team": "Команда из 5 человек",
-        "image": "/images/jokerino.png",
+        "image": "/images/jokerino.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -789,7 +789,7 @@
         ],
         "date": "2025",
         "team": "Команда из 3 человек",
-        "image": "/images/gossip.png",
+        "image": "/images/gossip.webp",
         "github": "",
         "platforms": "WebGL",
         "responsibilities": [
@@ -923,7 +923,7 @@
         ],
         "date": "2026",
         "team": "Команда студии",
-        "image": "/images/royalSolitaire.png",
+        "image": "/images/royalSolitaire.webp",
         "github": "",
         "platforms": "Android, IOS",
         "responsibilities": [
