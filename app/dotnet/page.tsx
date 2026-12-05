@@ -36,7 +36,7 @@ export default function DotnetPage() {
     <div className="min-h-screen overflow-x-hidden">
       <Nav />
 
-      <Hero
+      <Hero compact
         title={t.dotnet.title}
         about={t.dotnet.about}
         stack={t.dotnet.stack}
@@ -46,7 +46,7 @@ export default function DotnetPage() {
           { value: t.dotnet.statFormat, label: t.dotnet.statFormatLabel, small: true },
         ]}
         actions={
-          <ContactActions stack links={<TextLink href="#projects">{t.viewProjects} ↓</TextLink>}>
+          <ContactActions links={<TextLink href="#projects">{t.viewProjects} ↓</TextLink>}>
             <PillLink href={RESUME_DOTNET} download outline>
               <Download className="h-4 w-4" />
               {t.downloadResume}
@@ -55,9 +55,9 @@ export default function DotnetPage() {
         }
       />
 
-      <section id="projects" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
+      <section id="projects" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
         <SectionTitle title={t.dotnet.projects} note={t.dotnet.projectsNote} />
-        <div className="flex gap-6 overflow-x-auto snap-x snap-mandatory pb-4">
+        <div className="grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
           {dotnet.projects.map((project, i) => (
             <DotnetCard
               key={project.id}
@@ -69,12 +69,12 @@ export default function DotnetPage() {
         </div>
       </section>
 
-      <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
+      <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
         <SectionTitle title={t.dotnet.experience} note={t.dotnet.experienceNote} />
         <ExperienceList items={dotnet.experience} />
       </section>
 
-      <section id="skills" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
+      <section id="skills" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
         <SectionTitle title={t.dotnet.skills} />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10 border-t border-foreground/20 pt-10">
           {dotnet.skills.map((group) => (

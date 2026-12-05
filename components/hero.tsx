@@ -27,6 +27,27 @@ export function Hero({
   const { language } = useLanguage()
   const t = translations[language as keyof typeof translations]
 
+  if (compact) {
+    return (
+      <header id="top" className="max-w-7xl mx-auto px-5 md:px-10 pt-20 md:pt-24 pb-4">
+        <div className="grid gap-6 md:grid-cols-[1fr_auto] items-center">
+          <div>
+            <p className="font-script text-2xl">{t.name} · {t.location}</p>
+            <h1 className="mt-1 text-3xl sm:text-5xl font-black tracking-tight">{title}</h1>
+            <p className="mt-3 max-w-3xl text-sm md:text-base leading-relaxed">{about}</p>
+            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">{actions}</div>
+            <details className="mt-3 text-sm text-muted-foreground">
+              <summary className="cursor-pointer w-fit">{language === "ru" ? "Стек и опыт" : "Stack and experience"}</summary>
+              <p className="mt-2">{stack.join(" · ")}</p>
+              <p className="mt-1">{stats.map(stat => stat.value + " " + stat.label).join(" · ")}</p>
+            </details>
+          </div>
+          <img src={PHOTO_SRC} alt="" className="hidden md:block pencil w-36 h-44 object-contain" />
+        </div>
+      </header>
+    )
+  }
+
   return (
     <header id="top" className={`relative max-w-7xl mx-auto px-5 md:px-10 pt-16 ${compact ? "" : "lg:min-h-screen"}`}>
       <div className={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 ${compact ? "" : "lg:min-h-[calc(100vh-4rem)]"}`}>

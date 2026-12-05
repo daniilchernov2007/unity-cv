@@ -76,7 +76,7 @@ export function WorkCard({
           {tag}
         </span>
       </div>
-      <div className="flex items-baseline justify-between gap-3 mt-4">
+      <div className="order-first flex items-baseline justify-between gap-3 mb-2">
         <h3 className="font-bold text-lg leading-tight truncate group-hover:link-underline">{title}</h3>
         {index !== undefined && (
           <span className="text-xs text-muted-foreground tabular-nums shrink-0">{String(index).padStart(2, "0")}</span>

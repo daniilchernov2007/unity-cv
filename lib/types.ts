@@ -42,6 +42,8 @@ export type DotnetProject = {
   website?: string
   github?: string
   image?: string
+  imageCaption?: string
+  websiteLabel?: string
   featured?: boolean
 }
 

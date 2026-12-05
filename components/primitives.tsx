@@ -24,9 +24,9 @@ export function HandUnderline({ className }: { className?: string }) {
 
 export function SectionTitle({ title, note, children }: { title: string; note?: string; children?: ReactNode }) {
   return (
-    <div className="flex flex-wrap items-end justify-between gap-6 mb-10">
+    <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
       <div className="relative">
-        <h2 className="text-5xl md:text-7xl font-black tracking-tighter leading-none">{title}</h2>
+        <h2 className="text-3xl md:text-5xl font-black tracking-tighter leading-none">{title}</h2>
         <HandUnderline className="w-full h-3 mt-1 text-foreground/70" />
         {note && (
           <span className="block mt-2 sm:mt-0 sm:absolute sm:-right-4 sm:translate-x-full sm:-top-2 font-script text-3xl text-foreground/80 -rotate-3 sm:-rotate-6 whitespace-nowrap">

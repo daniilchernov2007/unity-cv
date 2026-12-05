@@ -19,8 +19,24 @@
         "featured": true
       },
       {
+        "id": "swipe2pass",
+        "title": "Swipe2Pass",
+        "role": "Developer",
+        "status": "Mobile app",
+        "description": "Driving theory practice with illustrated questions and explanations of the answers.",
+        "highlights": [
+          "Exam practice questions",
+          "Answer explanations with references to traffic rules"
+        ],
+        "technologies": [],
+        "website": "https://swipe2pass.ru/",
+        "image": "/images/swipe2pass.webp"
+      },
+      {
         "id": "local-ai-hub",
         "title": "Local AI Hub — ZERO",
+        "image": "/images/local-ai-hub.png",
+        "imageCaption": "ZERO desktop chat design preview",
         "role": "Own project",
         "status": "Own project · In development",
         "description": "Personal AI companion: a local server on C#/.NET 10 with long-term memory on SQLite, streaming chat and portability between machines. Runs on a local model through Ollama — one AI, one owner, no cloud and no accounts.",
@@ -37,6 +53,10 @@
       {
         "id": "youtube-platform",
         "title": "YouTube Channel Automation Platform",
+        "image": "/images/youtube-automation.jpg",
+        "imageCaption": "Dashboard with demo data",
+        "website": "https://www.youtube.com/@empty-empty-double",
+        "websiteLabel": "Open YouTube channel",
         "role": "Own project",
         "status": "Own project",
         "description": "Platform for automating YouTube channels, with LLM and YouTube API integrations.",
@@ -110,8 +130,24 @@
         "featured": true
       },
       {
+        "id": "swipe2pass",
+        "title": "Swipe2Pass",
+        "role": "Разработчик",
+        "status": "Мобильное приложение",
+        "description": "Подготовка к экзамену по ПДД: билеты с иллюстрациями и разбор каждого ответа.",
+        "highlights": [
+          "Вопросы из экзаменационных билетов",
+          "Пояснения со ссылками на пункты ПДД"
+        ],
+        "technologies": [],
+        "website": "https://swipe2pass.ru/",
+        "image": "/images/swipe2pass.webp"
+      },
+      {
         "id": "local-ai-hub",
         "title": "Local AI Hub — ZERO",
+        "image": "/images/local-ai-hub.png",
+        "imageCaption": "Макет окна диалога ZERO",
         "role": "Личный проект",
         "status": "Личный проект · в разработке",
         "description": "Личный ИИ-компаньон: локальный сервер на C#/.NET 10 с долговременной памятью на SQLite, стриминговым чатом и переносимостью между машинами. Работает на локальной модели через Ollama — один ИИ, один владелец, без облака и аккаунтов.",
@@ -128,6 +164,10 @@
       {
         "id": "youtube-platform",
         "title": "Платформа автоматизации YouTube-каналов",
+        "image": "/images/youtube-automation.jpg",
+        "imageCaption": "Панель управления с демонстрационными данными",
+        "website": "https://www.youtube.com/@empty-empty-double",
+        "websiteLabel": "Открыть канал YouTube",
         "role": "Личный проект",
         "status": "Личный проект",
         "description": "Платформа для автоматизации YouTube-каналов с интеграциями LLM и YouTube API.",

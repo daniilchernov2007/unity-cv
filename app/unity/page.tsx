@@ -49,7 +49,7 @@ export default function UnityPage() {
     <div className="min-h-screen overflow-x-hidden">
       <Nav />
 
-      <Hero
+      <Hero compact
         title={t.title}
         about={t.about}
         stack={keyStack}
@@ -59,7 +59,7 @@ export default function UnityPage() {
           { value: "Mobile · WebGL · PC", label: t.statPlatforms, small: true },
         ]}
         actions={
-          <ContactActions stack>
+          <ContactActions>
             <PillLink href={RESUME_UNITY} download outline>
               <Download className="h-4 w-4" />
               {s.downloadResume}
@@ -70,7 +70,7 @@ export default function UnityPage() {
 
       <ProjectsSection projects={projects} t={t} onSelect={setSelectedProject} />
 
-      <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
+      <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
         <SectionTitle title={t.experience} note={`${getCareerYears()}+ ${t.statYears}`} />
 
         <ExperienceList items={experience} />
@@ -137,7 +137,7 @@ function ProjectsSection({
   ]
 
   return (
-    <section id="projects" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
+    <section id="projects" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
       <SectionTitle title={t.navProjects} note={`${t.swipe} →`}>
         <div className="flex items-center gap-6">
           <div className="flex items-center gap-5">
