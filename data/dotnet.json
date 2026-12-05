@@ -22,15 +22,25 @@
         "id": "swipe2pass",
         "title": "Swipe2Pass",
         "role": "Developer",
-        "status": "Mobile app",
-        "description": "Driving theory practice with illustrated questions and explanations of the answers.",
+        "status": "Android app · Released",
+        "description": "Offline driving theory trainer with exam simulation, spaced repetition and a study plan.",
         "highlights": [
-          "Exam practice questions",
-          "Answer explanations with references to traffic rules"
+          "Official question sets for categories A/B/M and C/D, with practice by ticket or topic.",
+          "Timed exam simulation with additional questions after mistakes, following the GIBDD exam rules.",
+          "FSRS spaced repetition, a mistake review queue and a daily study plan based on the exam date.",
+          "Answer explanations link to the relevant traffic rules. Questions, illustrations and progress are available offline."
         ],
-        "technologies": [],
+        "technologies": [
+          "Flutter",
+          "Dart",
+          "Riverpod",
+          "Drift",
+          "SQLite",
+          "FSRS"
+        ],
         "website": "https://swipe2pass.ru/",
-        "image": "/images/swipe2pass.webp"
+        "image": "/images/swipe2pass.webp",
+        "imageCaption": "Timed exam and answer explanation"
       },
       {
         "id": "local-ai-hub",
@@ -133,15 +143,25 @@
         "id": "swipe2pass",
         "title": "Swipe2Pass",
         "role": "Разработчик",
-        "status": "Мобильное приложение",
-        "description": "Подготовка к экзамену по ПДД: билеты с иллюстрациями и разбор каждого ответа.",
+        "status": "Android-приложение · Выпущено",
+        "description": "Офлайн-тренажёр ПДД с симуляцией экзамена, интервальным повторением и планом подготовки.",
         "highlights": [
-          "Вопросы из экзаменационных билетов",
-          "Пояснения со ссылками на пункты ПДД"
+          "Официальные билеты для категорий A/B/M и C/D. Можно решать билеты целиком или заниматься по темам.",
+          "Симуляция экзамена ГИБДД с таймером и дополнительными вопросами за ошибки.",
+          "Интервальное повторение на FSRS, разбор ошибок и дневной план подготовки к выбранной дате.",
+          "Пояснения к ответам со ссылками на пункты ПДД. Вопросы, иллюстрации и прогресс доступны офлайн."
         ],
-        "technologies": [],
+        "technologies": [
+          "Flutter",
+          "Dart",
+          "Riverpod",
+          "Drift",
+          "SQLite",
+          "FSRS"
+        ],
         "website": "https://swipe2pass.ru/",
-        "image": "/images/swipe2pass.webp"
+        "image": "/images/swipe2pass.webp",
+        "imageCaption": "Экзамен с таймером и пояснение к ответу"
       },
       {
         "id": "local-ai-hub",
