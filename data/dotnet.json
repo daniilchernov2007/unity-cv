@@ -7,11 +7,13 @@
         "role": "Co-founder, developer",
         "status": "Own product · In production",
         "description": "CRM for small businesses with online booking. I developed booking and scheduling and am responsible for the infrastructure: a separate database per company, daily backups, monitoring and deployment.",
-        "highlights": [
-          "Online booking and schedule",
-          "Separate database per company",
-          "Daily backups",
-          "Monitoring and deployment"
+        "responsibilities": [
+          "Implemented online booking and scheduling in ASP.NET Core.",
+          "Isolated company data in separate PostgreSQL databases.",
+          "Handle deployment, monitoring and daily backups."
+        ],
+        "features": [
+          "Online booking and schedule management for small businesses."
         ],
         "technologies": ["ASP.NET Core", "PostgreSQL"],
         "website": "https://stackum.ru/",
@@ -24,7 +26,12 @@
         "role": "Developer",
         "status": "Android app · Released",
         "description": "Offline driving theory trainer with exam simulation, spaced repetition and a study plan.",
-        "highlights": [
+        "responsibilities": [
+          "Built the Flutter app with Drift and SQLite for local progress storage. Bundled the questions and illustrations for offline practice.",
+          "Implemented the exam rules, including a 20-minute timer and extra question blocks after mistakes.",
+          "Integrated FSRS to schedule the next review based on the user's answer."
+        ],
+        "features": [
           "Official question sets for categories A/B/M and C/D, with practice by ticket or topic.",
           "Timed exam simulation with additional questions after mistakes, following the GIBDD exam rules.",
           "FSRS spaced repetition, a mistake review queue and a daily study plan based on the exam date.",
@@ -50,12 +57,15 @@
         "role": "Own project",
         "status": "Own project · In development",
         "description": "Personal AI companion: a local server on C#/.NET 10 with long-term memory on SQLite, streaming chat and portability between machines. Runs on a local model through Ollama — one AI, one owner, no cloud and no accounts.",
-        "highlights": [
-          "Layered solution: API, Application, Contracts, Infrastructure",
-          "Long-term memory on SQLite, portable between machines",
-          "Unit and integration tests on xUnit, plus a benchmark tool",
-          "Desktop client on WPF and local speech recognition with Whisper",
-          "Localhost-only API that rejects outside connections"
+        "responsibilities": [
+          "Separated API, application logic, contracts and infrastructure into .NET projects.",
+          "Integrated streaming responses through Ollama and stored conversation data with EF Core and SQLite.",
+          "Implemented portable backups and tested that a conversation can continue after restore.",
+          "Built a WPF client with local speech recognition through Whisper."
+        ],
+        "features": [
+          "Streaming chat with local models and long-term memory.",
+          "Desktop chat with voice input and a localhost-only API."
         ],
         "technologies": ["C#", ".NET 10", "ASP.NET Core", "EF Core", "SQLite", "Ollama", "Whisper", "WPF", "xUnit"],
         "featured": true
@@ -70,11 +80,14 @@
         "role": "Own project",
         "status": "Own project",
         "description": "Platform for automating YouTube channels, with LLM and YouTube API integrations.",
-        "highlights": [
-          "CQRS with MediatR",
-          "Background jobs on Hangfire",
-          "LLM and YouTube API integrations",
-          "Docker on a VPS, CI/CD through GitHub Actions"
+        "responsibilities": [
+          "Separated commands and queries with CQRS and MediatR.",
+          "Moved background processing to Hangfire and connected the YouTube API and LLM services.",
+          "Containerized the service with Docker and configured deployment with GitHub Actions."
+        ],
+        "features": [
+          "Dashboard for managing multiple channels.",
+          "Scheduled publication, video metadata updates and channel analytics."
         ],
         "technologies": ["ASP.NET Core 8", "C#", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker", "GitHub Actions"]
       }
@@ -128,11 +141,13 @@
         "role": "Сооснователь, разработчик",
         "status": "Свой продукт · в продакшене",
         "description": "CRM для малого бизнеса с онлайн-записью. Разработал онлайн-запись и расписание, отвечаю за инфраструктуру: отдельная база данных на каждую компанию, ежедневные бэкапы, мониторинг и деплой.",
-        "highlights": [
-          "Онлайн-запись и расписание",
-          "Отдельная база данных на каждую компанию",
-          "Ежедневные бэкапы",
-          "Мониторинг и деплой"
+        "responsibilities": [
+          "Реализовал онлайн-запись и расписание на ASP.NET Core.",
+          "Организовал хранение данных каждой компании в отдельной базе PostgreSQL.",
+          "Отвечаю за деплой, мониторинг и ежедневные резервные копии."
+        ],
+        "features": [
+          "Онлайн-запись и управление расписанием для малого бизнеса."
         ],
         "technologies": ["ASP.NET Core", "PostgreSQL"],
         "website": "https://stackum.ru/",
@@ -145,7 +160,12 @@
         "role": "Разработчик",
         "status": "Android-приложение · Выпущено",
         "description": "Офлайн-тренажёр ПДД с симуляцией экзамена, интервальным повторением и планом подготовки.",
-        "highlights": [
+        "responsibilities": [
+          "Разработал приложение на Flutter. Прогресс хранится на устройстве через Drift и SQLite, а вопросы и иллюстрации включены в сборку.",
+          "Реализовал правила экзамена с таймером на 20 минут и дополнительными блоками вопросов за ошибки.",
+          "Интегрировал FSRS для расчёта даты следующего повторения по результату ответа."
+        ],
+        "features": [
           "Официальные билеты для категорий A/B/M и C/D. Можно решать билеты целиком или заниматься по темам.",
           "Симуляция экзамена ГИБДД с таймером и дополнительными вопросами за ошибки.",
           "Интервальное повторение на FSRS, разбор ошибок и дневной план подготовки к выбранной дате.",
@@ -171,12 +191,15 @@
         "role": "Личный проект",
         "status": "Личный проект · в разработке",
         "description": "Личный ИИ-компаньон: локальный сервер на C#/.NET 10 с долговременной памятью на SQLite, стриминговым чатом и переносимостью между машинами. Работает на локальной модели через Ollama — один ИИ, один владелец, без облака и аккаунтов.",
-        "highlights": [
-          "Многослойное решение: API, Application, Contracts, Infrastructure",
-          "Долговременная память на SQLite с переносом между машинами",
-          "Unit- и интеграционные тесты на xUnit, собственный бенчмарк",
-          "Десктопный клиент на WPF и локальное распознавание речи через Whisper",
-          "API только для localhost: внешние подключения отклоняются"
+        "responsibilities": [
+          "Разделил решение на .NET на проекты API, прикладной логики, контрактов и инфраструктуры.",
+          "Подключил потоковые ответы Ollama и хранение истории через EF Core и SQLite.",
+          "Реализовал перенос резервных копий. Интеграционный тест проверяет, что после восстановления можно продолжить диалог.",
+          "Разработал WPF-клиент с локальным распознаванием речи через Whisper."
+        ],
+        "features": [
+          "Потоковый чат на локальной модели с долговременной памятью.",
+          "Десктопный чат с голосовым вводом и API, доступным только на localhost."
         ],
         "technologies": ["C#", ".NET 10", "ASP.NET Core", "EF Core", "SQLite", "Ollama", "Whisper", "WPF", "xUnit"],
         "featured": true
@@ -191,11 +214,14 @@
         "role": "Личный проект",
         "status": "Личный проект",
         "description": "Платформа для автоматизации YouTube-каналов с интеграциями LLM и YouTube API.",
-        "highlights": [
-          "CQRS на MediatR",
-          "Фоновые задачи на Hangfire",
-          "Интеграции с LLM и YouTube API",
-          "Docker на VPS, CI/CD через GitHub Actions"
+        "responsibilities": [
+          "Разделил команды и запросы по CQRS с помощью MediatR.",
+          "Вынес фоновые задачи в Hangfire и подключил YouTube API и LLM-сервисы.",
+          "Упаковал сервис в Docker и настроил деплой через GitHub Actions."
+        ],
+        "features": [
+          "Панель для управления несколькими каналами.",
+          "Публикация по расписанию, обновление метаданных видео и аналитика каналов."
         ],
         "technologies": ["ASP.NET Core 8", "C#", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker", "GitHub Actions"]
       }

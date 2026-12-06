@@ -37,7 +37,8 @@ export type DotnetProject = {
   role: string
   status: string
   description: string
-  highlights: string[]
+  responsibilities: string[]
+  features: string[]
   technologies: string[]
   website?: string
   github?: string
