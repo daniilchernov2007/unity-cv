@@ -5,14 +5,13 @@
       "position": "Unity Developer",
       "duration": "January 2026 – November 2026",
       "responsibilities": [
-        "Mobile games for iOS and Android — from prototype to store release",
-        "Playable ads built from existing projects",
-        "TeamCity CI/CD: automated Android and iOS builds, testing, QA builds and store uploads",
-        "Addressables and CDN: optimized bundle loading and unloading",
-        "A/B tests via Varioqub and remote balance overrides",
-        "Ad SDKs (AppLovin MAX, Unity LevelPlay, AdMob, Unity Ads), analytics (Firebase, GameAnalytics, AppsFlyer, Adjust, AppMetrica) and Unity IAP",
-        "Optimized memory, frame rate and build size",
-        "Worked with publishers and aggregators during release and used Cursor, Claude Code and ChatGPT in development"
+        "Full development and release cycle for 4 mobile casual/puzzle games on iOS and Android (Google Play & App Store, including releases with PlayStorm and live patch support)",
+        "Built gameplay logic, meta-systems (daily rewards, fortune wheel, piggy bank, adaptive difficulty, offers) and UI on a modular Zenject (DI) + UniTask architecture",
+        "Set up remote content delivery via Addressables and S3/CDN: level bundles and JSON balance configs updated without a store rebuild",
+        "Configured A/B testing (Varioqub, Firebase Remote Config) and rewrote the remote balance config patcher",
+        "Integrated end-to-end analytics (28+ game events in Firebase and AppMetrica, AppsFlyer, Adjust, GameAnalytics), ad mediation (AppLovin MAX, Unity LevelPlay, AdMob) and Unity IAP (deferred purchases, restore)",
+        "Built the TeamCity CI/CD pipeline with custom .NET 10 tools: automated .aab/.ipa builds on Windows & macOS, signing, QA cheat builds, content validation and auto-upload to Google Play & TestFlight",
+        "Created playable ads from existing projects and optimized RAM usage, FPS and build size"
       ]
     },
     {
@@ -20,11 +19,11 @@
       "position": "Unity Developer",
       "duration": "August 2023 – September 2025",
       "responsibilities": [
-        "Developed and maintained Unity games in a team",
-        "Addressables and UniTask optimization, Android → WebGL porting",
-        "Legacy code refactoring, 10+ updates for released games",
-        "Polish: DOTween animations and custom shaders",
-        "WebGL platform SDKs, IAP and ads; GameAnalytics and Yandex Metrica. Worked with artists, game designers and QA"
+        "Developed and maintained 6 commercial WebGL & mobile games (roguelike deckbuilder, match-3 with visual novel, strategy, hidden object, puzzles) in teams of 3–5; shipped 10+ content updates",
+        "Designed and implemented game systems on Zenject, UniRx and UniTask: combat/card mechanics, shop and economy, battle pass, quests and scalable game modes; built one title from scratch as sole programmer",
+        "Optimized cold start, memory and WebGL build size with Addressables; ported Android games to WebGL with responsive PC & mobile browser UI",
+        "Refactored legacy code and polished games with procedural DOTween animations, custom shaders (Shader Graph) and VFX",
+        "Integrated WebGL platform SDKs (Yandex Games etc.), IAP, ads and analytics (GameAnalytics, Yandex Metrica)"
       ]
     }
   ],
@@ -34,14 +33,13 @@
       "position": "Unity-разработчик",
       "duration": "Январь 2026 – Ноябрь 2026",
       "responsibilities": [
-        "Мобильные игры под iOS и Android — от прототипа до релиза в сторах",
-        "Playable-реклама на базе существующих проектов",
-        "CI/CD на TeamCity: автосборка Android и iOS, тестирование, QA-билды и загрузка в сторы",
-        "Addressables и CDN: оптимизация загрузки и выгрузки бандлов",
-        "A/B-тесты через Varioqub и удалённые оверрайды баланса",
-        "SDK рекламы (AppLovin MAX, Unity LevelPlay, AdMob, Unity Ads), аналитики (Firebase, GameAnalytics, AppsFlyer, Adjust, AppMetrica) и покупок (Unity IAP)",
-        "Оптимизация памяти, FPS и размера билда",
-        "Работа с издателями и агрегаторами при выпуске игр, использование Cursor, Claude Code и ChatGPT в разработке"
+        "Полный цикл разработки и релиза 4 мобильных казуальных/puzzle-игр под iOS и Android (Google Play и App Store, включая релизы с издателем PlayStorm и live-поддержку патчей)",
+        "Разрабатывал игровую логику, мета-системы (daily rewards, колесо фортуны, копилка, адаптивная сложность, офферы) и UI на базе модульной архитектуры с Zenject (DI) и UniTask",
+        "Настроил доставку удалённого контента через Addressables и S3/CDN: обновление бандлов уровней и JSON-конфигов баланса без перевыпуска билда в сторах",
+        "Подключил A/B-тестирование (Varioqub, Firebase Remote Config) и переписал патчер удалённых конфигураций баланса",
+        "Интегрировал сквозную аналитику (28+ игровых событий в Firebase и AppMetrica, AppsFlyer, Adjust, GameAnalytics), рекламную медиацию (AppLovin MAX, Unity LevelPlay, AdMob) и покупки Unity IAP (deferred purchases, restore)",
+        "Построил CI/CD-пайплайн на TeamCity с собственными .NET 10-утилитами: автосборка .aab/.ipa на Windows и macOS, подпись, чит-билды для QA, валидация контента и автозагрузка в Google Play / TestFlight",
+        "Создавал playable-рекламу на базе существующих проектов и оптимизировал потребление RAM, FPS и размер сборок"
       ]
     },
     {
@@ -49,11 +47,11 @@
       "position": "Unity-разработчик",
       "duration": "Август 2023 – Сентябрь 2025",
       "responsibilities": [
-        "Разработка и поддержка игр на Unity в команде",
-        "Оптимизация через Addressables и UniTask, портирование Android → WebGL",
-        "Рефакторинг legacy-кода, 10+ обновлений вышедших игр",
-        "Полировка: анимации на DOTween, кастомные шейдеры",
-        "SDK WebGL-платформ, покупки и реклама; GameAnalytics и Яндекс Метрика. Работа с художниками, геймдизайнерами и QA"
+        "Разработка и live-поддержка 6 коммерческих WebGL и мобильных игр (roguelike deckbuilder, match-3 с визуальной новеллой, стратегия, hidden object, головоломки) в командах 3–5 человек; 10+ контентных обновлений",
+        "Проектировал и реализовывал игровые системы на Zenject, UniRx и UniTask: боевые/карточные механики, магазин и экономика, баттлпасс, система квестов и масштабируемые режимы; один из проектов разработал с нуля как единственный программист",
+        "Оптимизировал холодный старт, память и размер WebGL-билдов через Addressables, портировал игры с Android на WebGL с адаптацией UI под ПК и мобильные браузеры",
+        "Выполнял рефакторинг legacy-кода и доводил проекты до полированного состояния: процедурные анимации на DOTween, кастомные шейдеры (Shader Graph) и визуальные эффекты",
+        "Интегрировал SDK WebGL-платформ (Яндекс Игры и др.), внутриигровые покупки, рекламу и аналитику (GameAnalytics, Яндекс Метрика)"
       ]
     }
   ]

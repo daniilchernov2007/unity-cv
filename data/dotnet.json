@@ -104,32 +104,26 @@
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "Unity Developer (C#)",
+        "position": "C# / Unity Developer (.NET Build & Release Tooling)",
         "duration": "January 2026 – November 2026",
         "responsibilities": [
-          "Internal .NET tools (C#, .NET 10) for the build and release pipeline",
-          "Automated builds for Android and iOS and Android publication to Google Play via the Android Publisher API",
-          "Content and config uploader to object storage (AWS SDK for S3, Yandex Cloud) with manifest versioning",
-          "Google Sheets and Drive API parser that turns spreadsheets into JSON configs and generates code",
-          "CI/CD on TeamCity: Windows and macOS agents, PowerShell scripts, build notifications via webhooks",
-          "Reworked the reflection-based JSON config patcher for remote config and A/B tests",
-          "External services and SDK integrations: Firebase, AppMetrica, AppsFlyer, ad mediation, in-app purchases",
-          "Client-side C# (Unity): architecture, async/await, memory and performance optimization",
-          "Use of Claude Code and Codex in day-to-day development"
+          "Built internal CLI and service tools in C# (.NET 10) for automated Android/iOS builds and release publishing via Google Play Android Publisher API and TestFlight (4 shipped products)",
+          "Implemented a content and JSON config uploader to S3-compatible object storage (AWS SDK for S3, Yandex Cloud) with manifest versioning for live updates without app rebuilds",
+          "Developed a Google Sheets / Google Drive API parser and code generator: converts spreadsheets into typed JSON configs and C# code with validation and webhook reports",
+          "Rewrote the reflection-based JSON config patcher for remote overrides and A/B tests",
+          "Configured the TeamCity CI/CD pipeline (Windows & macOS agents, PowerShell scripts, build signing, webhook notifications), reducing release prep to a 1-click run",
+          "Client-side C# / Unity: modular DI architecture (Zenject) with async/await, external REST services and SDKs (Firebase, AppMetrica, AppsFlyer, IAP), memory profiling and optimization"
         ]
       },
       {
         "company": "CarrotHood",
-        "position": "Unity Developer (C#)",
+        "position": "C# / Unity Developer",
         "duration": "August 2023 – September 2025",
         "responsibilities": [
-          "Designed and implemented logic and service systems: event mechanics, data persistence, API interaction",
-          "Team work on product support and growth: task planning, code review, shipping updates",
-          "Performance through asynchronous programming and multithreading",
-          "Legacy code refactoring and architecture improvements",
-          "Integrations with analytics, platform SDKs and external REST services",
-          "Adapted apps to different environments and platforms (Android, WebGL)",
-          "Worked with QA, designers and analysts towards project goals"
+          "Designed extensible modular C# architecture using OOP, SOLID, Dependency Injection (Zenject) and async/reactive programming (async/await, UniTask, UniRx) across 6 shipped commercial titles and 10+ updates",
+          "Implemented application logic, event-driven systems, state persistence and integrations with external REST APIs and platform SDKs",
+          "Refactored legacy code, profiled memory and optimized async/multithreaded data loading",
+          "Participated in the full team cycle: task decomposition, code review, QA testing and production releases"
         ]
       }
     ]
@@ -239,32 +233,26 @@
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "Unity-разработчик (C#)",
+        "position": "C# / Unity-разработчик (.NET Build & Release Tooling)",
         "duration": "Январь 2026 – Ноябрь 2026",
         "responsibilities": [
-          "Внутренние .NET-утилиты (C#, .NET 10) для сборочного конвейера",
-          "Автоматизация сборок Android и iOS, публикация Android-приложений в Google Play через Android Publisher API",
-          "Утилита выгрузки контента и конфигураций в объектное хранилище (AWS SDK для S3, Yandex Cloud) с версионированием манифестов",
-          "Парсер Google Sheets и Drive API: превращает таблицы в JSON-конфиги и генерирует код",
-          "CI/CD на TeamCity: агенты на Windows и macOS, сценарии на PowerShell, уведомления о сборках через вебхуки",
-          "Переписал рефлексионный патчер JSON-конфигов для удалённой конфигурации и A/B-тестов",
-          "Интеграция внешних сервисов и SDK: Firebase, AppMetrica, AppsFlyer, рекламная медиация, внутриигровые покупки",
-          "Клиентская разработка на C# (Unity): архитектура, async/await, оптимизация памяти и производительности",
-          "Использование Claude Code и Codex в повседневной разработке"
+          "Разработал CLI- и серверные утилиты на C# (.NET 10) для автоматической сборки Android/iOS и публикации релизов через Google Play Android Publisher API и TestFlight (4 выпущенных продукта)",
+          "Реализовал сервис выгрузки контента и JSON-конфигураций в S3-совместимое объектное хранилище (AWS SDK for S3, Yandex Cloud) с версионированием манифестов для обновления контента без перевыпуска приложения",
+          "Разработал парсер и кодогенератор на базе Google Sheets / Google Drive API: конвертация таблиц в типизированные JSON-конфиги и C#-код с валидацией данных и отчётами по вебхукам",
+          "Переписал рефлексионный патчер JSON-конфигураций для удалённых оверрайдов и A/B-тестов",
+          "Настроил CI/CD-конвейер на TeamCity (Windows и macOS-агенты, PowerShell, автоподпись сборок, вебхук-уведомления), сведя подготовку релиза к запуску в 1 клик",
+          "На клиентской стороне (C# / Unity): модульная архитектура с DI (Zenject) и async/await, интеграция REST-сервисов и SDK (Firebase, AppMetrica, AppsFlyer, IAP), профилирование и оптимизация памяти"
         ]
       },
       {
         "company": "CarrotHood",
-        "position": "Unity-разработчик (C#)",
+        "position": "C# / Unity-разработчик",
         "duration": "Август 2023 – Сентябрь 2025",
         "responsibilities": [
-          "Проектирование и реализация логики и сервисных систем: событийные механики, сохранение данных, взаимодействие с API",
-          "Работа в команде над поддержкой и развитием продукта: планирование задач, участие в code review, выпуск обновлений",
-          "Оптимизация кода и работы приложений: асинхронное программирование и многопоточность",
-          "Рефакторинг и поддержка legacy-кода, внедрение улучшений в архитектуру",
-          "Интеграция со сторонними сервисами и API: аналитика, платформенные SDK, внешние REST-сервисы",
-          "Адаптация приложений под разные окружения и платформы (Android, WebGL)",
-          "Взаимодействие с командой (QA, дизайнеры, аналитики) для достижения целей проекта"
+          "Проектировал расширяемую модульную архитектуру на C# с применением ООП, SOLID, Dependency Injection (Zenject) и асинхронного/реактивного подхода (async/await, UniTask, UniRx) в 6 коммерческих проектах и 10+ обновлениях",
+          "Разрабатывал прикладную бизнес-логику, событийные системы, экономику, хранение состояния и взаимодействие с внешними REST API и платформенными SDK",
+          "Выполнял рефакторинг legacy-кода, профилирование памяти и многопоточную/асинхронную оптимизацию загрузки данных",
+          "Участвовал в полном цикле командной разработки: декомпозиция задач, code review, тестирование с QA и выпуск обновлений"
         ]
       }
     ]

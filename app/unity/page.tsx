@@ -7,7 +7,7 @@ import siteText from "@/data/site.json"
 import projectsData from "@/data/projects.json"
 import experienceData from "@/data/experience.json"
 import { RESUME_UNITY } from "@/lib/site"
-import { experienceDuration, withCrmExperience } from "@/lib/experience"
+import { experienceDuration } from "@/lib/experience"
 import type { Project, ProjectCollection } from "@/lib/types"
 import { useLanguage, usePageMeta } from "@/components/language"
 import { Nav } from "@/components/nav"
@@ -42,7 +42,7 @@ export default function UnityPage() {
   const t = translations[language as keyof typeof translations]
   const s = siteText[language as keyof typeof siteText]
   const projects: ProjectCollection = projectsData[language as keyof typeof projectsData]
-  const experience = withCrmExperience(experienceData[language as keyof typeof experienceData], language)
+  const experience = experienceData[language as keyof typeof experienceData]
   const unityDuration = experienceDuration(language, true)
 
   usePageMeta(PAGE_META)
