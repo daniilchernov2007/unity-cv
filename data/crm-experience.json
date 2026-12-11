@@ -1,0 +1,26 @@
+{
+  "en": {
+    "company": "Pravovoy Kapital MFC",
+    "position": "Junior Fullstack Developer (C# / ASP.NET Core, Vue 3)",
+    "responsibilities": [
+      "Maintained the internal CRM and customer portal for a microfinance company.",
+      "Built and updated ASP.NET Core REST endpoints for listing, filtering and updating loan applications.",
+      "Implemented server-side filtering by status and date, sorting and pagination with MongoDB.",
+      "Built Vue components for forms and application lists, including loading, empty and error states.",
+      "Added collateral-specific fields and server-side validation, with API errors displayed inline.",
+      "Displayed notification history in application records, including channel, time and delivery status."
+    ]
+  },
+  "ru": {
+    "company": "МКК «Правовой Капитал»",
+    "position": "Junior Fullstack-разработчик (C# / ASP.NET Core, Vue 3)",
+    "responsibilities": [
+      "Разрабатывал и сопровождал внутреннюю CRM и личный кабинет клиента.",
+      "Дорабатывал эндпоинты REST API на ASP.NET Core для чтения, фильтрации и обновления заявок.",
+      "Реализовывал серверную фильтрацию по статусу и периоду, сортировку и пагинацию на MongoDB.",
+      "Разрабатывал компоненты Vue для форм и списков заявок, обрабатывал загрузку, пустые результаты и ошибки.",
+      "Добавлял поля по типу залога и серверную валидацию с выводом ошибок рядом с полями.",
+      "Добавил историю уведомлений в карточку заявки: канал, время и статус доставки."
+    ]
+  }
+}

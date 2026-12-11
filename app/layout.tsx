@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     path: "/",
     title: "Daniil Chernov — C# Software Engineer",
     description:
-      "C# developer in commercial work since 2023: .NET tools, ASP.NET Core backends and Unity games shipped to app stores.",
+      "C# developer with experience in ASP.NET Core, .NET release tools and commercial Unity games.",
     image: "/images/og-home.jpg",
   }),
 };

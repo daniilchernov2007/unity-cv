@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react"
 import translations from "@/data/translations.json"
 import siteText from "@/data/site.json"
 import projectsData from "@/data/projects.json"
-import { formatYears, getCareerYears } from "@/lib/site"
+import { experienceDuration, withCrmExperience } from "@/lib/experience"
 import { useLanguage, usePageMeta } from "@/components/language"
 import { Nav } from "@/components/nav"
 import { SectionTitle } from "@/components/primitives"
@@ -18,12 +18,12 @@ const PAGE_META = {
   en: {
     title: "Daniil Chernov — About",
     description:
-      "C# developer from Ekaterinburg in commercial development since 2023: .NET tooling, ASP.NET Core backends and Unity games. How I work, facts and experience.",
+      "C# developer from Ekaterinburg: .NET tooling, ASP.NET Core backends and Unity games. How I work, facts and experience.",
   },
   ru: {
     title: "Даниил Чернов — Обо мне",
     description:
-      "C#-разработчик из Екатеринбурга, в коммерческой разработке с 2023 года: .NET-инструменты, backend на ASP.NET Core и игры на Unity. Как я работаю, факты и опыт.",
+      "C#-разработчик из Екатеринбурга: .NET-инструменты, backend на ASP.NET Core и игры на Unity. Как я работаю, факты и опыт.",
   },
 }
 
@@ -32,6 +32,7 @@ export default function AboutPage() {
   const t = siteText[language as keyof typeof siteText]
   const tr = translations[language as keyof typeof translations]
   const projects = projectsData[language as keyof typeof projectsData]
+  const duration = experienceDuration(language)
 
   usePageMeta(PAGE_META)
 
@@ -44,7 +45,7 @@ export default function AboutPage() {
         about={t.about.lead}
         stack={t.about.stack}
         stats={[
-          { value: formatYears(getCareerYears(), language), label: t.about.statYears },
+          { value: duration, label: t.about.statYears },
           { value: String(projects.published.length), label: tr.statGames },
           { value: t.about.statScope, label: t.about.statScopeLabel, small: true },
         ]}
@@ -76,8 +77,8 @@ export default function AboutPage() {
       </section>
 
       <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
-        <SectionTitle title={t.about.experienceTitle} note={`${getCareerYears()}+ ${t.home.statYears}`} />
-        <ExperienceList items={t.about.experience} />
+        <SectionTitle title={t.about.experienceTitle} note={duration} />
+        <ExperienceList items={withCrmExperience(t.about.experience, language)} />
         <p className="text-sm text-muted-foreground mt-6">{tr.eduLine}</p>
       </section>
 

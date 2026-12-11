@@ -7,11 +7,12 @@
       "responsibilities": [
         "Mobile games for iOS and Android — from prototype to store release",
         "Playable ads built from existing projects",
-        "CI/CD on TeamCity: Android and iOS builds, store uploads, QA cheat builds",
+        "TeamCity CI/CD: automated Android and iOS builds, testing, QA builds and store uploads",
         "Addressables and CDN: optimized bundle loading and unloading",
         "A/B tests via Varioqub and remote balance overrides",
-        "SDKs: AppLovin MAX, LevelPlay, AdMob, Firebase, AppMetrica, AppsFlyer, Unity IAP",
-        "Optimization: memory, FPS, build size"
+        "Ad SDKs (AppLovin MAX, Unity LevelPlay, AdMob, Unity Ads), analytics (Firebase, GameAnalytics, AppsFlyer, Adjust, AppMetrica) and Unity IAP",
+        "Optimized memory, frame rate and build size",
+        "Worked with publishers and aggregators during release and used Cursor, Claude Code and ChatGPT in development"
       ]
     },
     {
@@ -23,7 +24,7 @@
         "Addressables and UniTask optimization, Android → WebGL porting",
         "Legacy code refactoring, 10+ updates for released games",
         "Polish: DOTween animations and custom shaders",
-        "WebGL platform SDKs, IAP, ads; GameAnalytics and Yandex Metrica"
+        "WebGL platform SDKs, IAP and ads; GameAnalytics and Yandex Metrica. Worked with artists, game designers and QA"
       ]
     }
   ],
@@ -35,11 +36,12 @@
       "responsibilities": [
         "Мобильные игры под iOS и Android — от прототипа до релиза в сторах",
         "Playable-реклама на базе существующих проектов",
-        "CI/CD на TeamCity: сборки Android и iOS, загрузка в сторы, чит-билды для QA",
+        "CI/CD на TeamCity: автосборка Android и iOS, тестирование, QA-билды и загрузка в сторы",
         "Addressables и CDN: оптимизация загрузки и выгрузки бандлов",
         "A/B-тесты через Varioqub и удалённые оверрайды баланса",
-        "SDK: AppLovin MAX, LevelPlay, AdMob, Firebase, AppMetrica, AppsFlyer, Unity IAP",
-        "Оптимизация: память, FPS, размер билда"
+        "SDK рекламы (AppLovin MAX, Unity LevelPlay, AdMob, Unity Ads), аналитики (Firebase, GameAnalytics, AppsFlyer, Adjust, AppMetrica) и покупок (Unity IAP)",
+        "Оптимизация памяти, FPS и размера билда",
+        "Работа с издателями и агрегаторами при выпуске игр, использование Cursor, Claude Code и ChatGPT в разработке"
       ]
     },
     {
@@ -51,7 +53,7 @@
         "Оптимизация через Addressables и UniTask, портирование Android → WebGL",
         "Рефакторинг legacy-кода, 10+ обновлений вышедших игр",
         "Полировка: анимации на DOTween, кастомные шейдеры",
-        "SDK WebGL-платформ, покупки, реклама; GameAnalytics и Яндекс Метрика"
+        "SDK WebGL-платформ, покупки и реклама; GameAnalytics и Яндекс Метрика. Работа с художниками, геймдизайнерами и QA"
       ]
     }
   ]

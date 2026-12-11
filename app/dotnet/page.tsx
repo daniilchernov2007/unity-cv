@@ -1,16 +1,21 @@
 "use client"
 
+import { useState } from "react"
 import { Download } from "lucide-react"
 import siteText from "@/data/site.json"
 import dotnetData from "@/data/dotnet.json"
-import { RESUME_DOTNET, formatYears, getCareerYears } from "@/lib/site"
+import translations from "@/data/translations.json"
+import { RESUME_DOTNET } from "@/lib/site"
+import { experienceDuration, withCrmExperience } from "@/lib/experience"
+import type { DotnetProject } from "@/lib/types"
 import { useLanguage, usePageMeta } from "@/components/language"
 import { Nav } from "@/components/nav"
 import { Chip, SectionTitle } from "@/components/primitives"
 import { ContactActions, Hero, PillLink, TextLink } from "@/components/hero"
 import { ContactsSection } from "@/components/contacts"
 import { ExperienceList } from "@/components/experience"
-import { DotnetCard } from "@/components/dotnet-projects"
+import { CardArrow, CardChips, WorkCard } from "@/components/work-card"
+import { PROJECT_CARD_CLASS, ProjectModal, ProjectsCarousel } from "@/components/projects-section"
 
 const PAGE_META = {
   en: {
@@ -26,9 +31,12 @@ const PAGE_META = {
 }
 
 export default function DotnetPage() {
+  const [selectedProject, setSelectedProject] = useState<DotnetProject | null>(null)
   const { language } = useLanguage()
   const t = siteText[language as keyof typeof siteText]
   const dotnet = dotnetData[language as keyof typeof dotnetData]
+  const experience = withCrmExperience(dotnet.experience, language)
+  const profile = translations[language as keyof typeof translations]
 
   usePageMeta(PAGE_META)
 
@@ -41,7 +49,7 @@ export default function DotnetPage() {
         about={t.dotnet.about}
         stack={t.dotnet.stack}
         stats={[
-          { value: formatYears(getCareerYears(), language), label: t.dotnet.statYears },
+          { value: experienceDuration(language), label: t.dotnet.statYears },
           { value: t.dotnet.statScope, label: t.dotnet.statScopeLabel, small: true },
           { value: t.dotnet.statFormat, label: t.dotnet.statFormatLabel, small: true },
         ]}
@@ -55,23 +63,33 @@ export default function DotnetPage() {
         }
       />
 
-      <section id="projects" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
-        <SectionTitle title={t.dotnet.projects} note={t.dotnet.projectsNote} />
-        <div className="grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
-          {dotnet.projects.map((project, i) => (
-            <DotnetCard
-              key={project.id}
-              project={project}
-              index={i + 1}
-              visitLabel={t.dotnet.visitWebsite}
-            />
-          ))}
-        </div>
-      </section>
+      <ProjectsCarousel title={t.dotnet.projects} note={t.dotnet.projectsNote}>
+        {dotnet.projects.map((project, i) => (
+          <WorkCard
+            key={project.id}
+            className={PROJECT_CARD_CLASS}
+            onClick={() => setSelectedProject(project)}
+            image={project.image}
+            tag={project.status}
+            tagDark={Boolean(project.featured)}
+            title={project.title}
+            index={i + 1}
+            meta={project.role}
+            description={project.description}
+            footer={
+              <>
+                <CardChips items={project.technologies.slice(0, 2)} />
+                <CardArrow />
+              </>
+            }
+          />
+        ))}
+      </ProjectsCarousel>
 
       <section id="experience" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
         <SectionTitle title={t.dotnet.experience} note={t.dotnet.experienceNote} />
-        <ExperienceList items={dotnet.experience} />
+        <ExperienceList items={experience} />
+        <p className="text-sm text-muted-foreground mt-6">{profile.eduLine}</p>
       </section>
 
       <section id="skills" className="max-w-7xl mx-auto px-5 md:px-10 py-8 md:py-12">
@@ -91,6 +109,29 @@ export default function DotnetPage() {
       </section>
 
       <ContactsSection heading={t.workTogether} note={t.writeMe} />
+
+      {selectedProject && (
+        <ProjectModal
+          project={{
+            title: selectedProject.title,
+            description: selectedProject.description,
+            role: selectedProject.role,
+            image: selectedProject.image,
+            imageCaption: selectedProject.imageCaption,
+            responsibilities: selectedProject.responsibilities,
+            features: selectedProject.features,
+            technologies: selectedProject.technologies,
+            github: selectedProject.github,
+            website: selectedProject.website,
+            websiteLabel: selectedProject.websiteLabel ?? t.dotnet.visitWebsite,
+            details: [
+              { label: profile.status, value: selectedProject.status },
+              { label: profile.role, value: selectedProject.role },
+            ],
+          }}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
     </div>
   )
 }

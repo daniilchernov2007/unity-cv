@@ -28,7 +28,6 @@ export const RESUME_DOTNET = withBase("/resume/daniil-chernov-csharp.pdf")
 export const RESUME_UNITY = withBase("/resume/daniil-chernov-unity.pdf")
 
 const BIRTH_DATE = new Date(2001, 6, 9)
-const CAREER_START = new Date(2023, 7, 1)
 
 function pluralYearsRu(years: number) {
   const d = years % 10
@@ -51,14 +50,4 @@ export function getAge() {
 export function formatAge(age: number, language: string) {
   if (language !== "ru") return `${age} y.o.`
   return `${age} ${pluralYearsRu(age)}`
-}
-
-export function getCareerYears() {
-  const years = (Date.now() - CAREER_START.getTime()) / (365.25 * 24 * 3600 * 1000)
-  return Math.round(years)
-}
-
-export function formatYears(years: number, language: string) {
-  if (language !== "ru") return String(years)
-  return `${years} ${pluralYearsRu(years)}`
 }
