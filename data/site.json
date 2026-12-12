@@ -130,7 +130,7 @@
       "bioTitle": "How I work",
       "paragraphs": [
         "At PatternMasters I built .NET release tools and worked on Unity games. At CarrotHood I developed and supported Unity games in a team. Before that I worked on the internal CRM and customer portal at Pravovoy Kapital MFC.",
-        "Outside of work I build backend products on ASP.NET Core and bring them to production — Stackum, a CRM for small businesses, is the main one. I like writing clean, readable code and bringing projects to a polished state.",
+        "Outside of work I build my own backend products and bring them to production — Stackum (a CRM on ASP.NET Core for small businesses) and PINGRADAR (a 24/7 website monitoring and SEO/network tools service on Go and Nuxt 3). I like writing clean, readable code and bringing projects to a polished state.",
         "AI is part of how I work every day: I use Claude Code, Cursor and MCP servers."
       ],
       "factsTitle": "Facts",
@@ -160,6 +160,8 @@
       "otherTitle": "Beyond C#",
       "otherLead": "Swipe2Pass is an offline driving theory trainer built with Flutter, Drift and SQLite and published on RuStore.",
       "otherWebsite": "Open in RuStore",
+      "pingradarLead": "PINGRADAR is a 24/7 website monitoring service with Telegram alerts and 8 free SEO/network tools, built with Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker.",
+      "pingradarWebsite": "Open pingradar.ru",
       "experience": [
         {
           "company": "PatternMasters",
@@ -325,7 +327,7 @@
       "bioTitle": "Как я работаю",
       "paragraphs": [
         "В PatternMasters разрабатывал внутренние .NET-инструменты для релизного конвейера и игры на Unity. В CarrotHood работал над разработкой и поддержкой игр на Unity. До этого дорабатывал CRM и личный кабинет клиентов МКК «Правовой Капитал».",
-        "Вне работы делаю backend-продукты на ASP.NET Core и довожу их до продакшена — основной из них Stackum, CRM для малого бизнеса. Люблю чистый, понятный код и доводить проекты до полированного состояния.",
+        "Вне работы делаю собственные backend-продукты и довожу их до продакшена — Stackum (CRM для малого бизнеса на ASP.NET Core) и PINGRADAR (сервис 24/7-мониторинга сайтов и SEO/сетевых утилит на Go и Nuxt 3). Люблю чистый, понятный код и доводить проекты до полированного состояния.",
         "AI — часть моей ежедневной работы: пользуюсь Claude Code, Cursor и MCP-серверами каждый день."
       ],
       "factsTitle": "Факты",
@@ -355,6 +357,8 @@
       "otherTitle": "Кроме C#",
       "otherLead": "Swipe2Pass — офлайн-тренажёр ПДД на Flutter, Drift и SQLite. Опубликован в RuStore.",
       "otherWebsite": "Открыть в RuStore",
+      "pingradarLead": "PINGRADAR — сервис круглосуточного мониторинга сайтов с алертами в Telegram и 8 бесплатных SEO/сетевых утилит на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker.",
+      "pingradarWebsite": "Открыть pingradar.ru",
       "experience": [
         {
           "company": "PatternMasters",

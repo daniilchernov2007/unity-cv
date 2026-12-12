@@ -21,6 +21,39 @@
         "featured": true
       },
       {
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Author, developer",
+        "status": "Own product · In production",
+        "description": "24/7 website monitoring service with Telegram and Email alerts plus 8 free SEO and network diagnostic tools. Built with Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose.",
+        "responsibilities": [
+          "Designed a modular Go 1.25 backend with a unified Checker engine (9 checkers) reused across web tools, the 24/7 scheduler and Telegram bot.",
+          "Implemented a background monitoring scheduler with anti-false-positive protection (canary self-check, retries, debounce), SSRF protection (SafeNetKit) and rate limiting.",
+          "Built PostgreSQL 16 storage (pgx/v5, idempotent migrations), multi-provider OAuth (Yandex, Google, VK, Telegram), Telegram/SMTP alerts and payment gateways (Robokassa, YooKassa, Telegram Stars).",
+          "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and configured CI/CD (GitHub Actions → GHCR → VPS) with Caddy auto-HTTPS and SOPS + age secrets."
+        ],
+        "features": [
+          "24/7 monitoring of HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS with Telegram and Email alerts.",
+          "8 free SEO and network tools: YML/XML feed validator, SEO Guard, Telegram Webhook, Mail DNS (SPF/DKIM/DMARC), SSL/Domain, DNS Lookup, TCP Port Check and Security Headers.",
+          "Web dashboard with multi-provider OAuth, Telegram bot management and automated daily PostgreSQL backups."
+        ],
+        "technologies": [
+          "Go",
+          "PostgreSQL",
+          "Nuxt 3",
+          "Vue 3",
+          "Tailwind CSS",
+          "Telegram Bot",
+          "Docker",
+          "Caddy",
+          "GitHub Actions",
+          "SOPS"
+        ],
+        "website": "https://pingradar.ru/",
+        "image": "/images/pingradar.jpg",
+        "featured": true
+      },
+      {
         "id": "swipe2pass",
         "title": "Swipe2Pass",
         "role": "Developer",
@@ -147,6 +180,39 @@
         "technologies": ["ASP.NET Core", "PostgreSQL"],
         "website": "https://stackum.ru/",
         "image": "/images/stackum.jpg",
+        "featured": true
+      },
+      {
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Автор, разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "Сервис круглосуточного мониторинга сайтов с алертами в Telegram и на Email, а также 8 бесплатных SEO- и сетевых утилит. Построен на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose.",
+        "responsibilities": [
+          "Спроектировал модульный backend на Go 1.25 с единым ядром чекеров (9 проверок), переиспользуемым в веб-утилитах, фоновом планировщике и Telegram-боте.",
+          "Реализовал фоновый планировщик мониторинга с защитой от ложных срабатываний (канарейка, ретраи, debounce), защиту от SSRF (SafeNetKit) и rate limiting.",
+          "Реализовал хранилище на PostgreSQL 16 (pgx/v5, идемпотентные миграции), OAuth-авторизацию (Яндекс, Google, VK, Telegram), алерты в Telegram/Email и приём оплат (Робокасса, ЮKassa, Telegram Stars).",
+          "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил CI/CD (GitHub Actions → GHCR → VPS) с Caddy auto-HTTPS и шифрованием секретов через SOPS + age."
+        ],
+        "features": [
+          "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS-записей с мгновенными алертами в Telegram и на Email.",
+          "8 бесплатных SEO- и сетевых утилит: валидатор YML/XML-фидов, SEO-страж, Telegram Webhook, почтовый DNS (SPF/DKIM/DMARC), SSL/домен, DNS Lookup, проверка TCP-портов и Security Headers.",
+          "Личный кабинет с OAuth-входом, управление через Telegram-бота и ежедневные автобэкапы PostgreSQL."
+        ],
+        "technologies": [
+          "Go",
+          "PostgreSQL",
+          "Nuxt 3",
+          "Vue 3",
+          "Tailwind CSS",
+          "Telegram Bot",
+          "Docker",
+          "Caddy",
+          "GitHub Actions",
+          "SOPS"
+        ],
+        "website": "https://pingradar.ru/",
+        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {

@@ -13,6 +13,7 @@ import { ContactsSection } from "@/components/contacts"
 import { ExperienceList } from "@/components/experience"
 
 const RUSTORE = "https://www.rustore.ru/catalog/app/com.swipe2pass.app"
+const PINGRADAR = "https://pingradar.ru/"
 
 const PAGE_META = {
   en: {
@@ -84,16 +85,32 @@ export default function AboutPage() {
 
       <section id="other" className="max-w-7xl mx-auto px-5 md:px-10 py-20 md:py-28">
         <SectionTitle title={t.about.otherTitle} />
-        <p className="max-w-[48rem] text-[17px] leading-[1.75]">{t.about.otherLead}</p>
-        <a
-          href={RUSTORE}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 mt-5 text-sm font-semibold link-underline hover:opacity-70"
-        >
-          {t.about.otherWebsite}
-          <ArrowUpRight className="h-4 w-4" />
-        </a>
+        <div className="space-y-8 max-w-[48rem]">
+          <div>
+            <p className="text-[17px] leading-[1.75]">{t.about.pingradarLead}</p>
+            <a
+              href={PINGRADAR}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-3 text-sm font-semibold link-underline hover:opacity-70"
+            >
+              {t.about.pingradarWebsite}
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+          <div>
+            <p className="text-[17px] leading-[1.75]">{t.about.otherLead}</p>
+            <a
+              href={RUSTORE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-3 text-sm font-semibold link-underline hover:opacity-70"
+            >
+              {t.about.otherWebsite}
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        </div>
       </section>
 
       <ContactsSection heading={t.workTogether} note={t.writeMe} />
