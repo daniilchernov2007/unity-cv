@@ -112,6 +112,35 @@
       "screensSoon": "screenshots soon",
       "visitWebsite": "Visit website"
     },
+    "ai": {
+      "title": "AI / AI-Native Developer",
+      "about": "C# / .NET developer with 4+ years of commercial experience. I build AI services, backend tools and automation pipelines, and ship fullstack products using Claude Code, Cursor, Codex and MCP servers with normal engineering discipline: architecture, tests, Docker and CI/CD.",
+      "stack": [
+        "Claude Code",
+        "Cursor",
+        "MCP",
+        "LLM APIs",
+        "Ollama",
+        "C# / .NET 10",
+        "ASP.NET Core",
+        "Go",
+        "PostgreSQL",
+        "Nuxt 3 / Vue 3",
+        "Docker",
+        "CI/CD"
+      ],
+      "statYears": "years of commercial experience",
+      "statScope": "AI · Backend · Automation",
+      "statScopeLabel": "what I build",
+      "statFormat": "Remote · Hybrid",
+      "statFormatLabel": "work format",
+      "projects": "AI & Fullstack Projects",
+      "projectsNote": "products & automation",
+      "experience": "Experience",
+      "experienceNote": "commercial",
+      "skills": "Skills",
+      "visitWebsite": "Visit website"
+    },
     "about": {
       "title": "C# Software Engineer",
       "lead": "I'm Daniil Chernov, a C# developer from Ekaterinburg. I have worked on a commercial CRM, Unity games and internal .NET tools, and build my own ASP.NET Core backends.",
@@ -189,6 +218,7 @@
     "contacts": {
       "resumes": "Resumes (PDF)",
       "resumeDotnet": "C# / .NET resume",
+      "resumeAi": "AI Developer resume",
       "resumeUnity": "Unity resume",
       "download": "Download",
       "formatLine": "Remote · Hybrid · On-site · Open to relocation"
@@ -307,6 +337,35 @@
       "screensSoon": "скриншоты скоро",
       "visitWebsite": "Открыть сайт"
     },
+    "ai": {
+      "title": "AI / AI-Native разработчик",
+      "about": "Разработчик на C# / .NET с 4+ годами коммерческого опыта. Делаю AI-сервисы, бэкенд и автоматизацию, довожу свои fullstack-проекты до продакшена. Каждый день работаю с Claude Code, Cursor, Codex и MCP, при этом сам отвечаю за архитектуру, тесты, Docker и деплой.",
+      "stack": [
+        "Claude Code",
+        "Cursor",
+        "MCP",
+        "LLM API",
+        "Ollama",
+        "C# / .NET 10",
+        "ASP.NET Core",
+        "Go",
+        "PostgreSQL",
+        "Nuxt 3 / Vue 3",
+        "Docker",
+        "CI/CD"
+      ],
+      "statYears": "коммерческой разработки",
+      "statScope": "AI · Backend · Автоматизация",
+      "statScopeLabel": "что я делаю",
+      "statFormat": "Удалённо · Гибрид",
+      "statFormatLabel": "формат работы",
+      "projects": "AI и Fullstack проекты",
+      "projectsNote": "свои продукты и автоматизация",
+      "experience": "Опыт",
+      "experienceNote": "коммерческий",
+      "skills": "Навыки",
+      "visitWebsite": "Открыть сайт"
+    },
     "about": {
       "title": "C# Software Engineer",
       "lead": "Я — Даниил Чернов, C#-разработчик из Екатеринбурга. Работал над коммерческой CRM, играми на Unity и внутренними .NET-инструментами. Развиваю собственные backend-проекты на ASP.NET Core.",
@@ -384,6 +443,7 @@
     "contacts": {
       "resumes": "Резюме (PDF)",
       "resumeDotnet": "Резюме C# / .NET-разработчика",
+      "resumeAi": "Резюме AI-разработчика",
       "resumeUnity": "Резюме Unity-разработчика",
       "download": "Скачать",
       "formatLine": "Удалённо · Гибрид · В офисе · Готов к переезду"

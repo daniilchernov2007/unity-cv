@@ -2,7 +2,7 @@
 
 import { Download } from "lucide-react"
 import siteText from "@/data/site.json"
-import { RESUME_DOTNET, RESUME_UNITY } from "@/lib/site"
+import { RESUME_AI, RESUME_DOTNET, RESUME_UNITY } from "@/lib/site"
 import { useLanguage, usePageMeta } from "@/components/language"
 import { Nav } from "@/components/nav"
 import { ContactsSection } from "@/components/contacts"
@@ -33,6 +33,10 @@ export default function ContactsPage() {
         <div className="mt-10">
           <h2 className="text-xs uppercase tracking-widest text-muted-foreground">{t.contacts.resumes}</h2>
           <div className="flex flex-wrap gap-4 mt-4">
+            <PillLink href={RESUME_AI} download outline>
+              <Download className="h-4 w-4" />
+              {t.contacts.resumeAi}
+            </PillLink>
             <PillLink href={RESUME_DOTNET} download outline>
               <Download className="h-4 w-4" />
               {t.contacts.resumeDotnet}

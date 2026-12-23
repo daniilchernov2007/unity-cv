@@ -13,6 +13,7 @@ export function siteUrl(path: string) {
 export const ROUTES = {
   home: "/",
   dotnet: "/dotnet/",
+  ai: "/ai/",
   unity: "/unity/",
   about: "/about/",
   contacts: "/contacts/",
@@ -25,6 +26,7 @@ export const TELEGRAM = "https://t.me/potero"
 export const GITHUB = "https://github.com/daniilchernov2007"
 export const EMAIL = "daniilchernov1994@gmail.com"
 export const RESUME_DOTNET = withBase("/resume/daniil-chernov-csharp.pdf")
+export const RESUME_AI = withBase("/resume/daniil-chernov-ai.pdf")
 export const RESUME_UNITY = withBase("/resume/daniil-chernov-unity.pdf")
 
 const BIRTH_DATE = new Date(2001, 6, 9)

@@ -1,0 +1,236 @@
+{
+  "en": {
+    "projects": [
+      {
+        "id": "local-ai-hub",
+        "title": "Local AI Hub (ZERO)",
+        "role": "Author, developer",
+        "status": "Own project · In development",
+        "description": "Local AI server on C# / .NET 10 with long-term memory in SQLite, streaming chat and portable backups. Runs local models via Ollama and local voice input via Whisper without cloud dependencies.",
+        "responsibilities": [
+          "Split the .NET 10 solution into API, application logic, contracts and infrastructure.",
+          "Added streaming LLM responses via Ollama and conversation storage with EF Core and SQLite.",
+          "Implemented portable backup and restore, covered with integration tests.",
+          "Built a WPF desktop client with local speech recognition through Whisper."
+        ],
+        "features": [
+          "Streaming chat on local LLMs with persistent memory.",
+          "Localhost-only API, desktop client with voice input and backup portability."
+        ],
+        "technologies": ["C#", ".NET 10", "ASP.NET Core", "Ollama", "Whisper", "EF Core", "SQLite", "WPF", "xUnit"],
+        "image": "/images/local-ai-hub.png",
+        "imageCaption": "ZERO desktop chat preview",
+        "featured": true
+      },
+      {
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Author, developer",
+        "status": "Own product · In production",
+        "description": "Website monitoring service with Telegram and Email alerts plus 8 free SEO and network tools. Built solo on Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose using Claude Code and Cursor in daily work.",
+        "responsibilities": [
+          "Built a Go 1.25 backend with a shared checker engine (9 checks) used by the web tools, background scheduler and Telegram bot.",
+          "Implemented the monitoring scheduler with retries, debounce, canary self-check, SSRF protection and rate limiting.",
+          "Set up PostgreSQL 16 (pgx/v5, idempotent migrations), OAuth (Yandex, Google, VK, Telegram), Telegram/SMTP alerts and payments (Robokassa, YooKassa, Telegram Stars).",
+          "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and CI/CD (GitHub Actions -> GHCR -> VPS) with Caddy and SOPS."
+        ],
+        "features": [
+          "24/7 monitoring for HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS with Telegram and Email alerts.",
+          "8 free SEO and network tools, OAuth login, Telegram bot controls and daily PostgreSQL backups."
+        ],
+        "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
+        "website": "https://pingradar.ru/",
+        "image": "/images/pingradar.jpg",
+        "featured": true
+      },
+      {
+        "id": "youtube-platform",
+        "title": "YouTube Channel Automation Platform",
+        "role": "Own project",
+        "status": "Own project",
+        "description": "Service for managing multiple YouTube channels with LLM integrations, YouTube API and scheduled background jobs.",
+        "responsibilities": [
+          "Separated commands and queries with CQRS and MediatR on ASP.NET Core 8.",
+          "Connected LLM APIs and YouTube Data API, moved background jobs to Hangfire.",
+          "Containerized the app with Docker and set up deployment via GitHub Actions."
+        ],
+        "features": [
+          "Dashboard for multiple channels with scheduled publishing, metadata updates and analytics."
+        ],
+        "technologies": ["ASP.NET Core 8", "C#", "LLM API", "YouTube API", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker"],
+        "website": "https://www.youtube.com/@empty-empty-double",
+        "websiteLabel": "Open YouTube channel",
+        "image": "/images/youtube-automation.jpg",
+        "imageCaption": "Dashboard with demo data",
+        "featured": true
+      },
+      {
+        "id": "stackum",
+        "title": "Stackum CRM",
+        "role": "Co-founder, backend developer",
+        "status": "Own product · In production",
+        "description": "CRM for small businesses with online booking and scheduling. I wrote the booking backend and maintain production infrastructure: separate PostgreSQL database per company, daily backups, monitoring and deployment.",
+        "responsibilities": [
+          "Implemented online booking and schedule logic in ASP.NET Core.",
+          "Isolated each company in its own PostgreSQL database.",
+          "Maintain deployment, monitoring and daily backups."
+        ],
+        "features": [
+          "Online booking and schedule management for small service businesses."
+        ],
+        "technologies": ["ASP.NET Core", "C#", "PostgreSQL", "Docker"],
+        "website": "https://stackum.ru/",
+        "image": "/images/stackum.jpg"
+      }
+    ],
+    "skills": [
+      { "title": "AI Tools & Agents", "items": ["Claude Code", "Cursor", "Codex", "Gemini", "MCP servers", "Prompt Engineering"] },
+      { "title": "LLM & Local AI", "items": ["LLM APIs", "Ollama", "Whisper", "Streaming chat", "Long-term memory"] },
+      { "title": "Backend & Automation", "items": ["C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Google APIs", "Hangfire"] },
+      { "title": "Frontend & Bots", "items": ["Vue 3", "Nuxt 3", "JavaScript", "Tailwind CSS", "Telegram Bot API"] },
+      { "title": "Data & Cloud", "items": ["PostgreSQL", "SQLite", "MongoDB", "EF Core", "AWS S3 SDK", "Yandex Cloud"] },
+      { "title": "Infra & CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "PowerShell", "xUnit", "Git"] }
+    ],
+    "experience": [
+      {
+        "company": "PatternMasters",
+        "position": "C# / .NET Automation & Tooling Developer",
+        "duration": "January 2026 - November 2026",
+        "responsibilities": [
+          "Built internal CLI and backend utilities in C# (.NET 10) for Android/iOS builds and store uploads via Google Play Android Publisher API and TestFlight",
+          "Wrote a Google Sheets / Google Drive API parser and code generator that converts spreadsheets into typed JSON configs and C# code with validation and webhook reports",
+          "Built an S3 content uploader (AWS S3 SDK, Yandex Cloud) with manifest versioning and remote JSON config overrides for A/B tests",
+          "Set up TeamCity CI/CD (Windows/macOS agents, PowerShell scripts, signing, webhooks) so releases run in one click",
+          "Used Claude Code, Cursor, Codex and MCP servers daily for feature work, refactoring and internal tooling"
+        ]
+      },
+      {
+        "company": "CarrotHood",
+        "position": "C# Software Developer",
+        "duration": "August 2023 - September 2025",
+        "responsibilities": [
+          "Built modular client-service apps in C# (OOP, SOLID, DI, async/await) across 6 shipped commercial projects and 10+ updates",
+          "Integrated REST APIs and third-party SDKs, refactored legacy code and optimized memory usage and async loading",
+          "Participated in task breakdown, code reviews, QA testing and production releases"
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "projects": [
+      {
+        "id": "local-ai-hub",
+        "title": "Local AI Hub (ZERO)",
+        "role": "Автор, разработчик",
+        "status": "Личный проект · в разработке",
+        "description": "Локальный AI-сервер на C# / .NET 10 с долговременной памятью на SQLite, потоковым чатом и переносимыми бэкапами. Работает на локальных моделях через Ollama, голосовой ввод сделан через Whisper, без облаков и аккаунтов.",
+        "responsibilities": [
+          "Разделил решение на .NET 10 на проекты API, прикладной логики, контрактов и инфраструктуры.",
+          "Подключил потоковые ответы через Ollama и хранение истории диалогов в SQLite через EF Core.",
+          "Сделал перенос резервных копий и написал интеграционные тесты на восстановление диалога.",
+          "Собрал WPF-клиент с локальным распознаванием речи через Whisper."
+        ],
+        "features": [
+          "Потоковый чат на локальных LLM с долговременной памятью.",
+          "API только на localhost, десктопный клиент с голосовым вводом и переносимые бэкапы."
+        ],
+        "technologies": ["C#", ".NET 10", "ASP.NET Core", "Ollama", "Whisper", "EF Core", "SQLite", "WPF", "xUnit"],
+        "image": "/images/local-ai-hub.png",
+        "imageCaption": "Макет окна диалога ZERO",
+        "featured": true
+      },
+      {
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Автор, разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "Сервис мониторинга сайтов с алертами в Telegram и на почту, плюс 8 бесплатных SEO- и сетевых утилит. Сделал в одного на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose, в работе активно использовал Claude Code и Cursor.",
+        "responsibilities": [
+          "Сделал модульный бэкенд на Go 1.25 с общим ядром из 9 проверок, которое используется в веб-утилитах, фоновом планировщике и Telegram-боте.",
+          "Написал планировщик мониторинга с ретраями, debounce, канареечной самопроверкой, защитой от SSRF и rate limiting.",
+          "Подключил PostgreSQL 16 (pgx/v5, идемпотентные миграции), OAuth (Яндекс, Google, VK, Telegram), алерты в Telegram/Email и приём оплат (Робокасса, ЮKassa, Telegram Stars).",
+          "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил CI/CD (GitHub Actions -> GHCR -> VPS) с Caddy и SOPS."
+        ],
+        "features": [
+          "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS с алертами в Telegram и на Email.",
+          "8 бесплатных SEO и сетевых утилит, OAuth-вход, управление через Telegram-бота и ежедневные автобэкапы PostgreSQL."
+        ],
+        "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
+        "website": "https://pingradar.ru/",
+        "image": "/images/pingradar.jpg",
+        "featured": true
+      },
+      {
+        "id": "youtube-platform",
+        "title": "Платформа автоматизации YouTube-каналов",
+        "role": "Личный проект",
+        "status": "Личный проект",
+        "description": "Сервис для управления несколькими YouTube-каналами с интеграциями LLM, YouTube API и фоновыми задачами по расписанию.",
+        "responsibilities": [
+          "Разделил команды и запросы по CQRS через MediatR на ASP.NET Core 8.",
+          "Подключил LLM API и YouTube Data API, вынес фоновую обработку в Hangfire.",
+          "Упаковал сервис в Docker и настроил деплой через GitHub Actions."
+        ],
+        "features": [
+          "Панель управления каналами, публикация по расписанию, обновление метаданных и аналитика."
+        ],
+        "technologies": ["ASP.NET Core 8", "C#", "LLM API", "YouTube API", "MediatR", "EF Core", "PostgreSQL", "Hangfire", "Docker"],
+        "website": "https://www.youtube.com/@empty-empty-double",
+        "websiteLabel": "Открыть канал YouTube",
+        "image": "/images/youtube-automation.jpg",
+        "imageCaption": "Панель управления с демонстрационными данными",
+        "featured": true
+      },
+      {
+        "id": "stackum",
+        "title": "Stackum CRM",
+        "role": "Сооснователь, backend-разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "CRM для малого бизнеса с онлайн-записью и расписанием. Написал бэкенд для записи и отвечаю за прод: отдельная база PostgreSQL на каждую компанию, ежедневные бэкапы, мониторинг и деплой.",
+        "responsibilities": [
+          "Реализовал онлайн-запись и расписание на ASP.NET Core.",
+          "Сделал изоляцию данных клиентов в отдельных базах PostgreSQL.",
+          "Поддерживаю деплой, мониторинг и ежедневные бэкапы."
+        ],
+        "features": [
+          "Онлайн-запись и управление расписанием для малого бизнеса."
+        ],
+        "technologies": ["ASP.NET Core", "C#", "PostgreSQL", "Docker"],
+        "website": "https://stackum.ru/",
+        "image": "/images/stackum.jpg"
+      }
+    ],
+    "skills": [
+      { "title": "AI-инструменты и агенты", "items": ["Claude Code", "Cursor", "Codex", "Gemini", "MCP-серверы", "Prompt Engineering"] },
+      { "title": "LLM и локальный ИИ", "items": ["LLM API", "Ollama", "Whisper", "Streaming chat", "Долговременная память"] },
+      { "title": "Backend и автоматизация", "items": ["C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Google APIs", "Hangfire"] },
+      { "title": "Фронтенд и боты", "items": ["Vue 3", "Nuxt 3", "JavaScript", "Tailwind CSS", "Telegram Bot API"] },
+      { "title": "Данные и облако", "items": ["PostgreSQL", "SQLite", "MongoDB", "EF Core", "AWS S3 SDK", "Yandex Cloud"] },
+      { "title": "Инфра и CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "PowerShell", "xUnit", "Git"] }
+    ],
+    "experience": [
+      {
+        "company": "PatternMasters",
+        "position": "C# / .NET-разработчик автоматизации и инструментов",
+        "duration": "Январь 2026 - Ноябрь 2026",
+        "responsibilities": [
+          "Написал CLI- и серверные утилиты на C# (.NET 10) для сборки Android/iOS и автозагрузки релизов через Google Play Android Publisher API и TestFlight",
+          "Сделал парсер и кодогенератор на базе Google Sheets / Google Drive API: конвертация таблиц в типизированные JSON-конфиги и C#-код с валидацией и вебхук-отчётами",
+          "Реализовал выгрузку контента и JSON-конфигов в S3 (AWS S3 SDK, Yandex Cloud) с версионированием манифестов и удалёнными патчами для A/B-тестов",
+          "Настроил CI/CD на TeamCity (Windows/macOS-агенты, PowerShell, автоподпись, вебхуки), сократив подготовку релиза до одного клика",
+          "Каждый день работал с Claude Code, Cursor, Codex и MCP-серверами для разработки фич, рефакторинга и внутренних утилит"
+        ]
+      },
+      {
+        "company": "CarrotHood",
+        "position": "C#-разработчик",
+        "duration": "Август 2023 - Сентябрь 2025",
+        "responsibilities": [
+          "Разрабатывал клиент-сервисные приложения на C# (ООП, SOLID, DI, async/await) в 6 коммерческих проектах и 10+ обновлениях",
+          "Интегрировал внешние REST API и SDK, рефакторил legacy-код, оптимизировал память и асинхронную загрузку данных",
+          "Участвовал в декомпозиции задач, code review, тестировании с QA и выпуске релизов"
+        ]
+      }
+    ]
+  }
+}
