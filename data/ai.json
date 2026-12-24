@@ -2,6 +2,28 @@
   "en": {
     "projects": [
       {
+        "id": "pingradar-support-ai",
+        "title": "PINGRADAR Support AI",
+        "role": "Author, AI / backend developer",
+        "status": "Own product · In production",
+        "description": "Standalone Python AI support microservice for PINGRADAR. Runs a LangGraph agent with Hybrid RAG over Markdown docs, 9 MCP diagnostic tools, GigaChat fallback chain, Langfuse tracing and human-in-the-loop escalation via Telegram. Uses ~21 MiB RAM in production on a 1 GB VPS.",
+        "responsibilities": [
+          "Built a FastAPI + Pydantic v2 microservice on Python 3.12 (uv, ruff, Docker) connected to the Go backend over an internal Docker network with independent CI/CD via GHCR and SOPS.",
+          "Implemented a LangGraph StateGraph pipeline: deterministic guardrails before LLM calls (3-round limit, human request, prompt injection check), Hybrid RAG, parallel diagnostic tools (asyncio.gather) and typed Structured Output (LLMDecision).",
+          "Built Hybrid RAG over Markdown docs (heading-aware chunking, BM25 + embeddings / local char n-gram TF-IDF fallback merged with RRF) and a 4-model GigaChat fallback chain with 15-min cooldown on 429 and graceful degradation.",
+          "Wrapped 9 real PINGRADAR network and SEO checkers into an MCP server (Model Context Protocol SDK 2.x) with JSON compression, plus Langfuse Cloud OTLP v4 tracing and 43 pytest checks including a 20-case eval dataset."
+        ],
+        "features": [
+          "Answers support questions from the knowledge base and runs live HTTP, SSL, DNS, SPF/DKIM/DMARC, SEO and security checks before replying.",
+          "Human-in-the-loop with the Go backend and Telegram: confident answers go straight to the user, escalations send a summary card to the admin, and once a human replies the AI stays silent."
+        ],
+        "technologies": ["Python 3.12", "FastAPI", "Pydantic v2", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker", "GitHub Actions"],
+        "website": "https://pingradar.ru/support",
+        "websiteLabel": "Open PINGRADAR Support",
+        "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "featured": true
+      },
+      {
         "id": "local-ai-hub",
         "title": "Local AI Hub (ZERO)",
         "role": "Author, developer",
@@ -27,16 +49,16 @@
         "title": "PINGRADAR",
         "role": "Author, developer",
         "status": "Own product · In production",
-        "description": "Website monitoring service with Telegram and Email alerts plus 8 free SEO and network tools. Built solo on Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose using Claude Code and Cursor in daily work.",
+        "description": "Website monitoring service with Telegram and Email alerts, 8 free SEO and network tools and an integrated AI support chat. Built solo on Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose.",
         "responsibilities": [
-          "Built a Go 1.25 backend with a shared checker engine (9 checks) used by the web tools, background scheduler and Telegram bot.",
+          "Built a Go 1.25 backend with a shared checker engine (9 checks) used by the web tools, background scheduler, Telegram bot and AI support microservice.",
           "Implemented the monitoring scheduler with retries, debounce, canary self-check, SSRF protection and rate limiting.",
           "Set up PostgreSQL 16 (pgx/v5, idempotent migrations), OAuth (Yandex, Google, VK, Telegram), Telegram/SMTP alerts and payments (Robokassa, YooKassa, Telegram Stars).",
           "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and CI/CD (GitHub Actions -> GHCR -> VPS) with Caddy and SOPS."
         ],
         "features": [
           "24/7 monitoring for HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS with Telegram and Email alerts.",
-          "8 free SEO and network tools, OAuth login, Telegram bot controls and daily PostgreSQL backups."
+          "8 free SEO and network tools, OAuth login, Telegram bot controls, AI support chat and daily PostgreSQL backups."
         ],
         "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
         "website": "https://pingradar.ru/",
@@ -84,24 +106,24 @@
       }
     ],
     "skills": [
-      { "title": "AI Tools & Agents", "items": ["Claude Code", "Cursor", "Codex", "Gemini", "MCP servers", "Prompt Engineering"] },
-      { "title": "LLM & Local AI", "items": ["LLM APIs", "Ollama", "Whisper", "Streaming chat", "Long-term memory"] },
-      { "title": "Backend & Automation", "items": ["C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Google APIs", "Hangfire"] },
+      { "title": "AI Agents & RAG", "items": ["LangGraph", "Hybrid RAG", "BM25 / RRF", "Structured Output", "MCP SDK", "GigaChat API", "Langfuse", "Evals"] },
+      { "title": "AI Tools & Local AI", "items": ["Claude Code", "Cursor", "Codex", "Ollama", "Whisper", "Prompt Engineering"] },
+      { "title": "Backend & Automation", "items": ["Python", "FastAPI", "Pydantic v2", "C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Hangfire"] },
       { "title": "Frontend & Bots", "items": ["Vue 3", "Nuxt 3", "JavaScript", "Tailwind CSS", "Telegram Bot API"] },
       { "title": "Data & Cloud", "items": ["PostgreSQL", "SQLite", "MongoDB", "EF Core", "AWS S3 SDK", "Yandex Cloud"] },
-      { "title": "Infra & CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "PowerShell", "xUnit", "Git"] }
+      { "title": "Infra, Testing & CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "Pytest", "uv / ruff", "xUnit", "Git"] }
     ],
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "C# / .NET Automation & Tooling Developer",
+        "position": "C# / .NET Backend & Automation Developer",
         "duration": "January 2026 - November 2026",
         "responsibilities": [
-          "Built internal CLI and backend utilities in C# (.NET 10) for Android/iOS builds and store uploads via Google Play Android Publisher API and TestFlight",
-          "Wrote a Google Sheets / Google Drive API parser and code generator that converts spreadsheets into typed JSON configs and C# code with validation and webhook reports",
-          "Built an S3 content uploader (AWS S3 SDK, Yandex Cloud) with manifest versioning and remote JSON config overrides for A/B tests",
-          "Set up TeamCity CI/CD (Windows/macOS agents, PowerShell scripts, signing, webhooks) so releases run in one click",
-          "Used Claude Code, Cursor, Codex and MCP servers daily for feature work, refactoring and internal tooling"
+          "Built and maintained backend REST APIs on ASP.NET Core (.NET 10) for mobile games: player profiles, progression, remote configs, live-ops events and A/B overrides",
+          "Structured services using Clean Architecture, SOLID and DI (API, Application, Domain, Infrastructure), with DTO validation, Swagger/OpenAPI and integration tests",
+          "Implemented S3 content and versioned JSON config delivery (AWS S3 SDK, Yandex Cloud) plus a Google Sheets / Drive API parser and code generator",
+          "Built internal .NET CLI tools and TeamCity CI/CD pipelines (Android/iOS builds, Google Play Publisher API, TestFlight, webhooks)",
+          "Used Claude Code, Cursor, Codex and MCP servers daily for backend features, refactoring and internal tooling"
         ]
       },
       {
@@ -118,6 +140,28 @@
   },
   "ru": {
     "projects": [
+      {
+        "id": "pingradar-support-ai",
+        "title": "PINGRADAR Support AI",
+        "role": "Автор, AI / backend-разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "Отдельный Python AI-микросервис техподдержки для PINGRADAR. Внутри агент на LangGraph, гибридный RAG по Markdown-базе знаний, 9 диагностических инструментов через MCP, fallback-цепочка GigaChat, трейсинг в Langfuse и human-in-the-loop через Telegram. В продакшене на VPS с 1 ГБ RAM занимает около 21 МБ памяти.",
+        "responsibilities": [
+          "Сделал микросервис на Python 3.12, FastAPI и Pydantic v2 (uv, ruff, Docker), подключил к Go-бэкенду через внутреннюю сеть Docker с независимым CI/CD через GHCR и SOPS.",
+          "Собрал агентный пайплайн на LangGraph (StateGraph): детерминированные guardrails до вызова LLM (лимит 3 раундов, запрос оператора, проверка на prompt injection), Hybrid RAG, параллельный запуск чекеров (asyncio.gather) и типизированный Structured Output (LLMDecision).",
+          "Реализовал Hybrid RAG по Markdown-документации (чанкинг по заголовкам, BM25 + векторный поиск / локальный char n-gram TF-IDF fallback с объединением через RRF) и fallback-цепочку из 4 моделей GigaChat с cooldown на 429 и graceful degradation.",
+          "Обернул 9 реальных сетевых и SEO-чекеров PINGRADAR в MCP-сервер (Model Context Protocol SDK 2.x) со сжатием JSON, подключил трейсинг в Langfuse Cloud по OTLP v4 и написал 43 автотеста, включая Golden Dataset на 20 кейсов."
+        ],
+        "features": [
+          "Отвечает по базе знаний без выдумывания тарифов и перед ответом сам запускает проверки HTTP, SSL, DNS, SPF/DKIM/DMARC, SEO и заголовков безопасности.",
+          "Human-in-the-loop с Go-бэкендом и Telegram: уверенные ответы уходят пользователю без лишних уведомлений, при эскалации админ получает сводку в Telegram, а после ответа человека ИИ замолкает."
+        ],
+        "technologies": ["Python 3.12", "FastAPI", "Pydantic v2", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker", "GitHub Actions"],
+        "website": "https://pingradar.ru/support",
+        "websiteLabel": "Открыть поддержку PINGRADAR",
+        "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "featured": true
+      },
       {
         "id": "local-ai-hub",
         "title": "Local AI Hub (ZERO)",
@@ -144,16 +188,16 @@
         "title": "PINGRADAR",
         "role": "Автор, разработчик",
         "status": "Свой продукт · в продакшене",
-        "description": "Сервис мониторинга сайтов с алертами в Telegram и на почту, плюс 8 бесплатных SEO- и сетевых утилит. Сделал в одного на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose, в работе активно использовал Claude Code и Cursor.",
+        "description": "Сервис мониторинга сайтов с алертами в Telegram и на почту, 8 бесплатными SEO- и сетевыми утилитами и встроенной AI-техподдержкой. Сделал в одного на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose.",
         "responsibilities": [
-          "Сделал модульный бэкенд на Go 1.25 с общим ядром из 9 проверок, которое используется в веб-утилитах, фоновом планировщике и Telegram-боте.",
+          "Сделал модульный бэкенд на Go 1.25 с общим ядром из 9 проверок, которое используется в веб-утилитах, фоновом планировщике, Telegram-боте и AI-микросервисе поддержки.",
           "Написал планировщик мониторинга с ретраями, debounce, канареечной самопроверкой, защитой от SSRF и rate limiting.",
           "Подключил PostgreSQL 16 (pgx/v5, идемпотентные миграции), OAuth (Яндекс, Google, VK, Telegram), алерты в Telegram/Email и приём оплат (Робокасса, ЮKassa, Telegram Stars).",
           "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил CI/CD (GitHub Actions -> GHCR -> VPS) с Caddy и SOPS."
         ],
         "features": [
           "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS с алертами в Telegram и на Email.",
-          "8 бесплатных SEO и сетевых утилит, OAuth-вход, управление через Telegram-бота и ежедневные автобэкапы PostgreSQL."
+          "8 бесплатных SEO и сетевых утилит, OAuth-вход, управление через Telegram-бота, AI-поддержка и ежедневные автобэкапы PostgreSQL."
         ],
         "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
         "website": "https://pingradar.ru/",
@@ -201,23 +245,23 @@
       }
     ],
     "skills": [
-      { "title": "AI-инструменты и агенты", "items": ["Claude Code", "Cursor", "Codex", "Gemini", "MCP-серверы", "Prompt Engineering"] },
-      { "title": "LLM и локальный ИИ", "items": ["LLM API", "Ollama", "Whisper", "Streaming chat", "Долговременная память"] },
-      { "title": "Backend и автоматизация", "items": ["C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Google APIs", "Hangfire"] },
+      { "title": "AI-агенты и RAG", "items": ["LangGraph", "Hybrid RAG", "BM25 / RRF", "Structured Output", "MCP SDK", "GigaChat API", "Langfuse", "Evals"] },
+      { "title": "AI-инструменты и локальный ИИ", "items": ["Claude Code", "Cursor", "Codex", "Ollama", "Whisper", "Prompt Engineering"] },
+      { "title": "Backend и автоматизация", "items": ["Python", "FastAPI", "Pydantic v2", "C#", ".NET 10", "ASP.NET Core", "Go", "REST API", "Webhooks", "Hangfire"] },
       { "title": "Фронтенд и боты", "items": ["Vue 3", "Nuxt 3", "JavaScript", "Tailwind CSS", "Telegram Bot API"] },
       { "title": "Данные и облако", "items": ["PostgreSQL", "SQLite", "MongoDB", "EF Core", "AWS S3 SDK", "Yandex Cloud"] },
-      { "title": "Инфра и CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "PowerShell", "xUnit", "Git"] }
+      { "title": "Инфра, тесты и CI/CD", "items": ["Docker", "GitHub Actions", "TeamCity", "Caddy", "SOPS", "Pytest", "uv / ruff", "xUnit", "Git"] }
     ],
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "C# / .NET-разработчик автоматизации и инструментов",
+        "position": "C# / .NET Backend-разработчик и автоматизация",
         "duration": "Январь 2026 - Ноябрь 2026",
         "responsibilities": [
-          "Написал CLI- и серверные утилиты на C# (.NET 10) для сборки Android/iOS и автозагрузки релизов через Google Play Android Publisher API и TestFlight",
-          "Сделал парсер и кодогенератор на базе Google Sheets / Google Drive API: конвертация таблиц в типизированные JSON-конфиги и C#-код с валидацией и вебхук-отчётами",
-          "Реализовал выгрузку контента и JSON-конфигов в S3 (AWS S3 SDK, Yandex Cloud) с версионированием манифестов и удалёнными патчами для A/B-тестов",
-          "Настроил CI/CD на TeamCity (Windows/macOS-агенты, PowerShell, автоподпись, вебхуки), сократив подготовку релиза до одного клика",
+          "Разрабатывал и поддерживал серверные REST API на ASP.NET Core (.NET 10) для мобильных игр: профили игроков, прогрессия, удалённые конфиги, live-ops события и A/B-оверрайды",
+          "Проектировал сервисы по принципам Clean Architecture, SOLID и DI (слои API, Application, Domain, Infrastructure), настраивал валидацию DTO, Swagger/OpenAPI и тесты",
+          "Реализовал доставку контента и версионируемых JSON-конфигов в S3 (AWS S3 SDK, Yandex Cloud), а также парсер и кодогенератор на базе Google Sheets / Drive API",
+          "Написал внутренние CLI-утилиты на .NET и настроил CI/CD на TeamCity (сборка Android/iOS, Google Play Publisher API, TestFlight, вебхуки)",
           "Каждый день работал с Claude Code, Cursor, Codex и MCP-серверами для разработки фич, рефакторинга и внутренних утилит"
         ]
       },

@@ -21,12 +21,12 @@ const PAGE_META = {
   en: {
     title: "Daniil Chernov | AI / AI-Native Developer",
     description:
-      "AI and AI-native developer: local LLMs (Ollama, Whisper), LLM integrations, automation tools, ASP.NET Core, Go, PostgreSQL, Docker, Claude Code, Cursor and MCP.",
+      "AI and AI-native developer: Python, FastAPI, LangGraph, Hybrid RAG, MCP, GigaChat, Langfuse, local LLMs (Ollama, Whisper), C# / .NET 10, Go, PostgreSQL and Docker.",
   },
   ru: {
     title: "Даниил Чернов | AI / AI-Native разработчик",
     description:
-      "AI и AI-native разработчик: локальные LLM (Ollama, Whisper), интеграции LLM, автоматизация, ASP.NET Core, Go, PostgreSQL, Docker, Claude Code, Cursor и MCP.",
+      "AI и AI-native разработчик: Python, FastAPI, LangGraph, Hybrid RAG, MCP, GigaChat, Langfuse, локальные LLM (Ollama, Whisper), C# / .NET 10, Go, PostgreSQL и Docker.",
   },
 }
 

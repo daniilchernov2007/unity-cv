@@ -54,6 +54,27 @@
         "featured": true
       },
       {
+        "id": "pingradar-support-ai",
+        "title": "PINGRADAR Support AI",
+        "role": "Author, developer",
+        "status": "Own product · In production",
+        "description": "AI support microservice for PINGRADAR built with Python 3.12, FastAPI, LangGraph, Hybrid RAG, GigaChat and MCP. Runs live diagnostic checks, escalates complex tickets to Telegram and uses ~21 MiB RAM in production.",
+        "responsibilities": [
+          "Built a stateless FastAPI + Pydantic v2 microservice connected to the Go backend over an internal Docker network with independent CI/CD via GHCR and SOPS.",
+          "Implemented a LangGraph agent with deterministic guardrails, Hybrid RAG (BM25 + embeddings / char n-gram + RRF) and Structured Output.",
+          "Wrapped 9 PINGRADAR network and SEO checkers into an MCP server, added a 4-model GigaChat fallback chain, Langfuse tracing and 43 pytest checks."
+        ],
+        "features": [
+          "Answers questions from Markdown docs and runs real HTTP, SSL, DNS, SPF/DKIM/DMARC and SEO checks before replying.",
+          "Human-in-the-loop via Telegram: escalates refunds and low-confidence cases to an operator and stays silent once a human joins."
+        ],
+        "technologies": ["Python", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker"],
+        "website": "https://pingradar.ru/support",
+        "websiteLabel": "Open PINGRADAR Support",
+        "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "featured": true
+      },
+      {
         "id": "swipe2pass",
         "title": "Swipe2Pass",
         "role": "Developer",
@@ -137,15 +158,14 @@
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "C# / Unity Developer (.NET Build & Release Tooling)",
-        "duration": "January 2026 – November 2026",
+        "position": "C# / .NET Backend & Unity Developer",
+        "duration": "January 2026 - November 2026",
         "responsibilities": [
-          "Built internal CLI and service tools in C# (.NET 10) for automated Android/iOS builds and release publishing via Google Play Android Publisher API and TestFlight (4 shipped products)",
-          "Implemented a content and JSON config uploader to S3-compatible object storage (AWS SDK for S3, Yandex Cloud) with manifest versioning for live updates without app rebuilds",
-          "Developed a Google Sheets / Google Drive API parser and code generator: converts spreadsheets into typed JSON configs and C# code with validation and webhook reports",
-          "Rewrote the reflection-based JSON config patcher for remote overrides and A/B tests",
-          "Configured the TeamCity CI/CD pipeline (Windows & macOS agents, PowerShell scripts, build signing, webhook notifications), reducing release prep to a 1-click run",
-          "Client-side C# / Unity: modular DI architecture (Zenject) with async/await, external REST services and SDKs (Firebase, AppMetrica, AppsFlyer, IAP), memory profiling and optimization"
+          "Built and maintained backend REST APIs on ASP.NET Core (.NET 10) for mobile games: player profiles, progression, remote configs, live-ops events and A/B test overrides",
+          "Structured backend services following Clean Architecture, SOLID and DI (API, Application, Domain, Infrastructure layers), with DTO validation, Swagger/OpenAPI and integration tests",
+          "Implemented versioned JSON config and game content delivery to S3 (AWS S3 SDK, Yandex Cloud) plus a Google Sheets / Drive API parser and code generator for game data",
+          "Built internal .NET CLI tools and configured TeamCity CI/CD (Windows/macOS agents, PowerShell, signing, Google Play Publisher API, TestFlight, webhooks)",
+          "Integrated backend REST APIs and third-party SDKs (Firebase, AppMetrica, AppsFlyer, IAP) on the Unity client side with Zenject DI and async/await"
         ]
       },
       {
@@ -213,6 +233,27 @@
         ],
         "website": "https://pingradar.ru/",
         "image": "/images/pingradar.jpg",
+        "featured": true
+      },
+      {
+        "id": "pingradar-support-ai",
+        "title": "PINGRADAR Support AI",
+        "role": "Автор, разработчик",
+        "status": "Свой продукт · в продакшене",
+        "description": "AI-микросервис техподдержки для PINGRADAR на Python 3.12, FastAPI, LangGraph, Hybrid RAG, GigaChat и MCP. Сам запускает сетевые проверки, эскалирует сложные тикеты в Telegram и занимает около 21 МБ RAM в продакшене.",
+        "responsibilities": [
+          "Сделал stateless-микросервис на FastAPI и Pydantic v2, связал с Go-бэкендом по внутренней сети Docker и настроил независимый CI/CD через GHCR и SOPS.",
+          "Собрал агента на LangGraph с детерминированными guardrails, гибридным RAG (BM25 + векторный поиск / char n-gram + RRF) и Structured Output.",
+          "Обернул 9 чекеров PINGRADAR в MCP-сервер, добавил fallback-цепочку из 4 моделей GigaChat, трейсинг в Langfuse и 43 автотеста на pytest."
+        ],
+        "features": [
+          "Отвечает по Markdown-базе знаний и перед ответом сам запускает проверки HTTP, SSL, DNS, SPF/DKIM/DMARC и SEO.",
+          "Human-in-the-loop через Telegram: передаёт оператору возвраты и сложные тикеты со сводкой и замолкает после ответа человека."
+        ],
+        "technologies": ["Python", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker"],
+        "website": "https://pingradar.ru/support",
+        "websiteLabel": "Открыть поддержку PINGRADAR",
+        "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
         "featured": true
       },
       {
@@ -299,15 +340,14 @@
     "experience": [
       {
         "company": "PatternMasters",
-        "position": "C# / Unity-разработчик (.NET Build & Release Tooling)",
-        "duration": "Январь 2026 – Ноябрь 2026",
+        "position": "C# / .NET Backend & Unity-разработчик",
+        "duration": "Январь 2026 - Ноябрь 2026",
         "responsibilities": [
-          "Разработал CLI- и серверные утилиты на C# (.NET 10) для автоматической сборки Android/iOS и публикации релизов через Google Play Android Publisher API и TestFlight (4 выпущенных продукта)",
-          "Реализовал сервис выгрузки контента и JSON-конфигураций в S3-совместимое объектное хранилище (AWS SDK for S3, Yandex Cloud) с версионированием манифестов для обновления контента без перевыпуска приложения",
-          "Разработал парсер и кодогенератор на базе Google Sheets / Google Drive API: конвертация таблиц в типизированные JSON-конфиги и C#-код с валидацией данных и отчётами по вебхукам",
-          "Переписал рефлексионный патчер JSON-конфигураций для удалённых оверрайдов и A/B-тестов",
-          "Настроил CI/CD-конвейер на TeamCity (Windows и macOS-агенты, PowerShell, автоподпись сборок, вебхук-уведомления), сведя подготовку релиза к запуску в 1 клик",
-          "На клиентской стороне (C# / Unity): модульная архитектура с DI (Zenject) и async/await, интеграция REST-сервисов и SDK (Firebase, AppMetrica, AppsFlyer, IAP), профилирование и оптимизация памяти"
+          "Разрабатывал и поддерживал серверные REST API на ASP.NET Core (.NET 10) для мобильных игр: профили игроков, прогрессия, удалённые конфиги, live-ops события и A/B-оверрайды",
+          "Проектировал бэкенд-сервисы по принципам Clean Architecture, SOLID и DI (разделение на слои API, Application, Domain, Infrastructure), настраивал валидацию DTO, Swagger/OpenAPI и тесты",
+          "Реализовал доставку версионируемых JSON-конфигов и игрового контента через S3 (AWS S3 SDK, Yandex Cloud), а также парсер и кодогенератор из Google Sheets / Drive API",
+          "Разрабатывал внутренние CLI-утилиты на .NET и настроил CI/CD на TeamCity (Windows/macOS-агенты, PowerShell, автоподпись, Google Play Publisher API, TestFlight, вебхуки)",
+          "Интегрировал бэкенд-API и внешние SDK (Firebase, AppMetrica, AppsFlyer, IAP) на клиентской стороне (C# / Unity) с использованием Zenject DI и async/await"
         ]
       },
       {
