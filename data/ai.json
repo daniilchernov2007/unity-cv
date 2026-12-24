@@ -2,25 +2,25 @@
   "en": {
     "projects": [
       {
-        "id": "pingradar-support-ai",
-        "title": "PINGRADAR Support AI",
-        "role": "Author, AI / backend developer",
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Author, AI / fullstack developer",
         "status": "Own product · In production",
-        "description": "Standalone Python AI support microservice for PINGRADAR. Runs a LangGraph agent with Hybrid RAG over Markdown docs, 9 MCP diagnostic tools, GigaChat fallback chain, Langfuse tracing and human-in-the-loop escalation via Telegram. Uses ~21 MiB RAM in production on a 1 GB VPS.",
+        "description": "Website monitoring SaaS (Go, PostgreSQL, Nuxt 3 SSR, Docker) with 8 free SEO/network tools and a standalone Python AI support microservice (FastAPI, LangGraph, Hybrid RAG, GigaChat, MCP, Langfuse, ~21 MiB RAM on a 1 GB VPS).",
         "responsibilities": [
-          "Built a FastAPI + Pydantic v2 microservice on Python 3.12 (uv, ruff, Docker) connected to the Go backend over an internal Docker network with independent CI/CD via GHCR and SOPS.",
-          "Implemented a LangGraph StateGraph pipeline: deterministic guardrails before LLM calls (3-round limit, human request, prompt injection check), Hybrid RAG, parallel diagnostic tools (asyncio.gather) and typed Structured Output (LLMDecision).",
-          "Built Hybrid RAG over Markdown docs (heading-aware chunking, BM25 + embeddings / local char n-gram TF-IDF fallback merged with RRF) and a 4-model GigaChat fallback chain with 15-min cooldown on 429 and graceful degradation.",
-          "Wrapped 9 real PINGRADAR network and SEO checkers into an MCP server (Model Context Protocol SDK 2.x) with JSON compression, plus Langfuse Cloud OTLP v4 tracing and 43 pytest checks including a 20-case eval dataset."
+          "Built a standalone Python 3.12 AI support microservice (FastAPI, Pydantic v2, LangGraph StateGraph) with deterministic guardrails, Hybrid RAG (BM25 + embeddings / char n-gram + RRF), Structured Output and a 4-model GigaChat fallback chain.",
+          "Wrapped 9 real PINGRADAR network and SEO checkers into an MCP server (Model Context Protocol SDK 2.x), connected Langfuse Cloud OTLP v4 tracing and wrote 43 pytest checks including a 20-case eval dataset.",
+          "Integrated human-in-the-loop between the AI microservice and Go 1.25 backend over an internal Docker network: confident answers go straight to the user, escalations send a summary card to Telegram, and once a human replies the AI stays silent.",
+          "Built the core Go backend (monitoring scheduler, retries, debounce, SSRF protection, PostgreSQL 16, OAuth, Telegram/SMTP alerts, payments), Nuxt 3 SSR frontend and independent CI/CD pipelines (GitHub Actions -> GHCR -> VPS, Caddy, SOPS)."
         ],
         "features": [
-          "Answers support questions from the knowledge base and runs live HTTP, SSL, DNS, SPF/DKIM/DMARC, SEO and security checks before replying.",
-          "Human-in-the-loop with the Go backend and Telegram: confident answers go straight to the user, escalations send a summary card to the admin, and once a human replies the AI stays silent."
+          "AI support chat at pingradar.ru/support: answers from Markdown docs, runs live HTTP/SSL/DNS/SPF/SEO checks before replying and escalates complex tickets to Telegram.",
+          "24/7 monitoring for HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS, plus 8 free diagnostic tools, OAuth login and Telegram bot controls."
         ],
-        "technologies": ["Python 3.12", "FastAPI", "Pydantic v2", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker", "GitHub Actions"],
-        "website": "https://pingradar.ru/support",
-        "websiteLabel": "Open PINGRADAR Support",
+        "technologies": ["Python 3.12", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Go", "PostgreSQL", "Nuxt 3", "Docker", "GitHub Actions"],
+        "website": "https://pingradar.ru/",
         "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {
@@ -42,27 +42,6 @@
         "technologies": ["C#", ".NET 10", "ASP.NET Core", "Ollama", "Whisper", "EF Core", "SQLite", "WPF", "xUnit"],
         "image": "/images/local-ai-hub.png",
         "imageCaption": "ZERO desktop chat preview",
-        "featured": true
-      },
-      {
-        "id": "pingradar",
-        "title": "PINGRADAR",
-        "role": "Author, developer",
-        "status": "Own product · In production",
-        "description": "Website monitoring service with Telegram and Email alerts, 8 free SEO and network tools and an integrated AI support chat. Built solo on Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose.",
-        "responsibilities": [
-          "Built a Go 1.25 backend with a shared checker engine (9 checks) used by the web tools, background scheduler, Telegram bot and AI support microservice.",
-          "Implemented the monitoring scheduler with retries, debounce, canary self-check, SSRF protection and rate limiting.",
-          "Set up PostgreSQL 16 (pgx/v5, idempotent migrations), OAuth (Yandex, Google, VK, Telegram), Telegram/SMTP alerts and payments (Robokassa, YooKassa, Telegram Stars).",
-          "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and CI/CD (GitHub Actions -> GHCR -> VPS) with Caddy and SOPS."
-        ],
-        "features": [
-          "24/7 monitoring for HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS with Telegram and Email alerts.",
-          "8 free SEO and network tools, OAuth login, Telegram bot controls, AI support chat and daily PostgreSQL backups."
-        ],
-        "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
-        "website": "https://pingradar.ru/",
-        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {
@@ -141,25 +120,25 @@
   "ru": {
     "projects": [
       {
-        "id": "pingradar-support-ai",
-        "title": "PINGRADAR Support AI",
-        "role": "Автор, AI / backend-разработчик",
+        "id": "pingradar",
+        "title": "PINGRADAR",
+        "role": "Автор, AI / fullstack-разработчик",
         "status": "Свой продукт · в продакшене",
-        "description": "Отдельный Python AI-микросервис техподдержки для PINGRADAR. Внутри агент на LangGraph, гибридный RAG по Markdown-базе знаний, 9 диагностических инструментов через MCP, fallback-цепочка GigaChat, трейсинг в Langfuse и human-in-the-loop через Telegram. В продакшене на VPS с 1 ГБ RAM занимает около 21 МБ памяти.",
+        "description": "Сервис мониторинга сайтов (Go, PostgreSQL, Nuxt 3 SSR, Docker) с 8 бесплатными SEO- и сетевыми утилитами и отдельным Python AI-микросервисом техподдержки (FastAPI, LangGraph, Hybrid RAG, GigaChat, MCP, Langfuse, ~21 МБ RAM на VPS 1 ГБ).",
         "responsibilities": [
-          "Сделал микросервис на Python 3.12, FastAPI и Pydantic v2 (uv, ruff, Docker), подключил к Go-бэкенду через внутреннюю сеть Docker с независимым CI/CD через GHCR и SOPS.",
-          "Собрал агентный пайплайн на LangGraph (StateGraph): детерминированные guardrails до вызова LLM (лимит 3 раундов, запрос оператора, проверка на prompt injection), Hybrid RAG, параллельный запуск чекеров (asyncio.gather) и типизированный Structured Output (LLMDecision).",
-          "Реализовал Hybrid RAG по Markdown-документации (чанкинг по заголовкам, BM25 + векторный поиск / локальный char n-gram TF-IDF fallback с объединением через RRF) и fallback-цепочку из 4 моделей GigaChat с cooldown на 429 и graceful degradation.",
-          "Обернул 9 реальных сетевых и SEO-чекеров PINGRADAR в MCP-сервер (Model Context Protocol SDK 2.x) со сжатием JSON, подключил трейсинг в Langfuse Cloud по OTLP v4 и написал 43 автотеста, включая Golden Dataset на 20 кейсов."
+          "Вынес AI-техподдержку в отдельный микросервис на Python 3.12 (FastAPI, Pydantic v2, LangGraph StateGraph): детерминированные guardrails до вызова LLM, Hybrid RAG (BM25 + векторный поиск / char n-gram + RRF), Structured Output и fallback-цепочка из 4 моделей GigaChat.",
+          "Обернул 9 реальных сетевых и SEO-чекеров PINGRADAR в MCP-сервер (Model Context Protocol SDK 2.x), подключил трейсинг в Langfuse Cloud (OTLP v4) и написал 43 автотеста на pytest, включая Golden Dataset на 20 кейсов.",
+          "Связал AI-микросервис с Go-бэкендом по внутренней сети Docker с human-in-the-loop: уверенные ответы уходят пользователю напрямую, сложные тикеты прилетают админу в Telegram со сводкой, а после ответа человека ИИ замолкает.",
+          "Сделал основной Go 1.25 бэкенд (планировщик мониторинга, ретраи, debounce, защита от SSRF, PostgreSQL 16, OAuth, алерты, оплаты), фронтенд на Nuxt 3 SSR и независимый CI/CD (GitHub Actions -> GHCR -> VPS, Caddy, SOPS)."
         ],
         "features": [
-          "Отвечает по базе знаний без выдумывания тарифов и перед ответом сам запускает проверки HTTP, SSL, DNS, SPF/DKIM/DMARC, SEO и заголовков безопасности.",
-          "Human-in-the-loop с Go-бэкендом и Telegram: уверенные ответы уходят пользователю без лишних уведомлений, при эскалации админ получает сводку в Telegram, а после ответа человека ИИ замолкает."
+          "AI-поддержка на pingradar.ru/support: отвечает по Markdown-базе знаний, перед ответом сам запускает проверки HTTP/SSL/DNS/SPF/SEO и эскалирует сложные кейсы в Telegram.",
+          "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS, 8 бесплатных утилит, OAuth-вход и управление через Telegram-бота."
         ],
-        "technologies": ["Python 3.12", "FastAPI", "Pydantic v2", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker", "GitHub Actions"],
-        "website": "https://pingradar.ru/support",
-        "websiteLabel": "Открыть поддержку PINGRADAR",
+        "technologies": ["Python 3.12", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Go", "PostgreSQL", "Nuxt 3", "Docker", "GitHub Actions"],
+        "website": "https://pingradar.ru/",
         "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {
@@ -181,27 +160,6 @@
         "technologies": ["C#", ".NET 10", "ASP.NET Core", "Ollama", "Whisper", "EF Core", "SQLite", "WPF", "xUnit"],
         "image": "/images/local-ai-hub.png",
         "imageCaption": "Макет окна диалога ZERO",
-        "featured": true
-      },
-      {
-        "id": "pingradar",
-        "title": "PINGRADAR",
-        "role": "Автор, разработчик",
-        "status": "Свой продукт · в продакшене",
-        "description": "Сервис мониторинга сайтов с алертами в Telegram и на почту, 8 бесплатными SEO- и сетевыми утилитами и встроенной AI-техподдержкой. Сделал в одного на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose.",
-        "responsibilities": [
-          "Сделал модульный бэкенд на Go 1.25 с общим ядром из 9 проверок, которое используется в веб-утилитах, фоновом планировщике, Telegram-боте и AI-микросервисе поддержки.",
-          "Написал планировщик мониторинга с ретраями, debounce, канареечной самопроверкой, защитой от SSRF и rate limiting.",
-          "Подключил PostgreSQL 16 (pgx/v5, идемпотентные миграции), OAuth (Яндекс, Google, VK, Telegram), алерты в Telegram/Email и приём оплат (Робокасса, ЮKassa, Telegram Stars).",
-          "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил CI/CD (GitHub Actions -> GHCR -> VPS) с Caddy и SOPS."
-        ],
-        "features": [
-          "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS с алертами в Telegram и на Email.",
-          "8 бесплатных SEO и сетевых утилит, OAuth-вход, управление через Telegram-бота, AI-поддержка и ежедневные автобэкапы PostgreSQL."
-        ],
-        "technologies": ["Go", "PostgreSQL", "Nuxt 3", "Vue 3", "Telegram Bot", "Docker", "Caddy", "GitHub Actions", "SOPS", "Claude Code"],
-        "website": "https://pingradar.ru/",
-        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {

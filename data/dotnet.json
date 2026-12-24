@@ -25,53 +25,36 @@
         "title": "PINGRADAR",
         "role": "Author, developer",
         "status": "Own product · In production",
-        "description": "24/7 website monitoring service with Telegram and Email alerts plus 8 free SEO and network diagnostic tools. Built with Go, PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose.",
+        "description": "24/7 website monitoring service with Telegram and Email alerts, 8 free SEO and network diagnostic tools and a standalone Python AI support microservice. Built with Go, Python (FastAPI, LangGraph, RAG, MCP), PostgreSQL, Nuxt 3 SSR, Caddy and Docker Compose.",
         "responsibilities": [
-          "Designed a modular Go 1.25 backend with a unified Checker engine (9 checkers) reused across web tools, the 24/7 scheduler and Telegram bot.",
+          "Designed a modular Go 1.25 backend with a unified Checker engine (9 checkers) reused across web tools, the 24/7 scheduler, Telegram bot and AI support microservice.",
+          "Built a standalone Python 3.12 AI support microservice (FastAPI, LangGraph, Hybrid RAG, GigaChat fallback chain, MCP server over 9 checkers, Langfuse tracing, 43 pytest checks, ~21 MiB RAM) integrated with the Go backend and Telegram human-in-the-loop.",
           "Implemented a background monitoring scheduler with anti-false-positive protection (canary self-check, retries, debounce), SSRF protection (SafeNetKit) and rate limiting.",
           "Built PostgreSQL 16 storage (pgx/v5, idempotent migrations), multi-provider OAuth (Yandex, Google, VK, Telegram), Telegram/SMTP alerts and payment gateways (Robokassa, YooKassa, Telegram Stars).",
-          "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and configured CI/CD (GitHub Actions → GHCR → VPS) with Caddy auto-HTTPS and SOPS + age secrets."
+          "Built the Nuxt 3 (Vue 3 SSR) + Tailwind CSS frontend with RU/EN localization and configured independent CI/CD (GitHub Actions -> GHCR -> VPS) with Caddy auto-HTTPS and SOPS + age secrets."
         ],
         "features": [
           "24/7 monitoring of HTTP Uptime, SSL/domain expiry, SEO Guard and Mail DNS with Telegram and Email alerts.",
-          "8 free SEO and network tools: YML/XML feed validator, SEO Guard, Telegram Webhook, Mail DNS (SPF/DKIM/DMARC), SSL/Domain, DNS Lookup, TCP Port Check and Security Headers.",
-          "Web dashboard with multi-provider OAuth, Telegram bot management and automated daily PostgreSQL backups."
+          "AI support chat (pingradar.ru/support) backed by Markdown RAG and live diagnostic checks, with Telegram escalation to an operator.",
+          "8 free SEO and network tools, web dashboard with OAuth, Telegram bot controls and automated daily PostgreSQL backups."
         ],
         "technologies": [
           "Go",
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "RAG",
+          "MCP",
           "PostgreSQL",
           "Nuxt 3",
-          "Vue 3",
-          "Tailwind CSS",
-          "Telegram Bot",
           "Docker",
           "Caddy",
           "GitHub Actions",
           "SOPS"
         ],
         "website": "https://pingradar.ru/",
-        "image": "/images/pingradar.jpg",
-        "featured": true
-      },
-      {
-        "id": "pingradar-support-ai",
-        "title": "PINGRADAR Support AI",
-        "role": "Author, developer",
-        "status": "Own product · In production",
-        "description": "AI support microservice for PINGRADAR built with Python 3.12, FastAPI, LangGraph, Hybrid RAG, GigaChat and MCP. Runs live diagnostic checks, escalates complex tickets to Telegram and uses ~21 MiB RAM in production.",
-        "responsibilities": [
-          "Built a stateless FastAPI + Pydantic v2 microservice connected to the Go backend over an internal Docker network with independent CI/CD via GHCR and SOPS.",
-          "Implemented a LangGraph agent with deterministic guardrails, Hybrid RAG (BM25 + embeddings / char n-gram + RRF) and Structured Output.",
-          "Wrapped 9 PINGRADAR network and SEO checkers into an MCP server, added a 4-model GigaChat fallback chain, Langfuse tracing and 43 pytest checks."
-        ],
-        "features": [
-          "Answers questions from Markdown docs and runs real HTTP, SSL, DNS, SPF/DKIM/DMARC and SEO checks before replying.",
-          "Human-in-the-loop via Telegram: escalates refunds and low-confidence cases to an operator and stays silent once a human joins."
-        ],
-        "technologies": ["Python", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker"],
-        "website": "https://pingradar.ru/support",
-        "websiteLabel": "Open PINGRADAR Support",
         "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {
@@ -207,53 +190,36 @@
         "title": "PINGRADAR",
         "role": "Автор, разработчик",
         "status": "Свой продукт · в продакшене",
-        "description": "Сервис круглосуточного мониторинга сайтов с алертами в Telegram и на Email, а также 8 бесплатных SEO- и сетевых утилит. Построен на Go, PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose.",
+        "description": "Сервис круглосуточного мониторинга сайтов с алертами в Telegram и на Email, 8 бесплатными SEO- и сетевыми утилитами и отдельным Python AI-микросервисом техподдержки. Построен на Go, Python (FastAPI, LangGraph, RAG, MCP), PostgreSQL, Nuxt 3 SSR, Caddy и Docker Compose.",
         "responsibilities": [
-          "Спроектировал модульный backend на Go 1.25 с единым ядром чекеров (9 проверок), переиспользуемым в веб-утилитах, фоновом планировщике и Telegram-боте.",
+          "Спроектировал модульный backend на Go 1.25 с единым ядром чекеров (9 проверок), переиспользуемым в веб-утилитах, фоновом планировщике, Telegram-боте и AI-микросервисе поддержки.",
+          "Вынес AI-техподдержку в отдельный микросервис на Python 3.12 (FastAPI, LangGraph, Hybrid RAG, fallback-цепочка GigaChat, MCP-сервер поверх 9 чекеров, трейсинг в Langfuse, 43 автотеста на pytest, ~21 МБ RAM) с human-in-the-loop через Telegram.",
           "Реализовал фоновый планировщик мониторинга с защитой от ложных срабатываний (канарейка, ретраи, debounce), защиту от SSRF (SafeNetKit) и rate limiting.",
           "Реализовал хранилище на PostgreSQL 16 (pgx/v5, идемпотентные миграции), OAuth-авторизацию (Яндекс, Google, VK, Telegram), алерты в Telegram/Email и приём оплат (Робокасса, ЮKassa, Telegram Stars).",
-          "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил CI/CD (GitHub Actions → GHCR → VPS) с Caddy auto-HTTPS и шифрованием секретов через SOPS + age."
+          "Сделал фронтенд на Nuxt 3 (Vue 3 SSR) + Tailwind CSS с RU/EN-локализацией и настроил независимый CI/CD (GitHub Actions -> GHCR -> VPS) с Caddy auto-HTTPS и SOPS + age."
         ],
         "features": [
           "Круглосуточный мониторинг HTTP Uptime, SSL/домена, SEO Guard и почтовых DNS-записей с мгновенными алертами в Telegram и на Email.",
-          "8 бесплатных SEO- и сетевых утилит: валидатор YML/XML-фидов, SEO-страж, Telegram Webhook, почтовый DNS (SPF/DKIM/DMARC), SSL/домен, DNS Lookup, проверка TCP-портов и Security Headers.",
-          "Личный кабинет с OAuth-входом, управление через Telegram-бота и ежедневные автобэкапы PostgreSQL."
+          "AI-поддержка (pingradar.ru/support) на базе Markdown RAG и живых диагностических проверок с эскалацией сложных тикетов оператору в Telegram.",
+          "8 бесплатных SEO- и сетевых утилит, личный кабинет с OAuth, управление через Telegram-бота и ежедневные автобэкапы PostgreSQL."
         ],
         "technologies": [
           "Go",
+          "Python",
+          "FastAPI",
+          "LangGraph",
+          "RAG",
+          "MCP",
           "PostgreSQL",
           "Nuxt 3",
-          "Vue 3",
-          "Tailwind CSS",
-          "Telegram Bot",
           "Docker",
           "Caddy",
           "GitHub Actions",
           "SOPS"
         ],
         "website": "https://pingradar.ru/",
-        "image": "/images/pingradar.jpg",
-        "featured": true
-      },
-      {
-        "id": "pingradar-support-ai",
-        "title": "PINGRADAR Support AI",
-        "role": "Автор, разработчик",
-        "status": "Свой продукт · в продакшене",
-        "description": "AI-микросервис техподдержки для PINGRADAR на Python 3.12, FastAPI, LangGraph, Hybrid RAG, GigaChat и MCP. Сам запускает сетевые проверки, эскалирует сложные тикеты в Telegram и занимает около 21 МБ RAM в продакшене.",
-        "responsibilities": [
-          "Сделал stateless-микросервис на FastAPI и Pydantic v2, связал с Go-бэкендом по внутренней сети Docker и настроил независимый CI/CD через GHCR и SOPS.",
-          "Собрал агента на LangGraph с детерминированными guardrails, гибридным RAG (BM25 + векторный поиск / char n-gram + RRF) и Structured Output.",
-          "Обернул 9 чекеров PINGRADAR в MCP-сервер, добавил fallback-цепочку из 4 моделей GigaChat, трейсинг в Langfuse и 43 автотеста на pytest."
-        ],
-        "features": [
-          "Отвечает по Markdown-базе знаний и перед ответом сам запускает проверки HTTP, SSL, DNS, SPF/DKIM/DMARC и SEO.",
-          "Human-in-the-loop через Telegram: передаёт оператору возвраты и сложные тикеты со сводкой и замолкает после ответа человека."
-        ],
-        "technologies": ["Python", "FastAPI", "LangGraph", "Hybrid RAG", "GigaChat", "MCP", "Langfuse", "Pytest", "Docker"],
-        "website": "https://pingradar.ru/support",
-        "websiteLabel": "Открыть поддержку PINGRADAR",
         "github": "https://github.com/daniilchernov2007/pingradar-support-ai",
+        "image": "/images/pingradar.jpg",
         "featured": true
       },
       {
